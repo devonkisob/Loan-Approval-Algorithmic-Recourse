@@ -1,0 +1,27 @@
+column,logistic_coef_std
+annual_income:raw,2.168980613086233
+annual_income:log1p,0.2795501492511743
+savings_assets:raw,0.11745538685797542
+savings_assets:log1p,0.024515637649847526
+current_debt:raw,-2.195801031170299
+current_debt:log1p,-0.05468057342365021
+loan_amount:raw,-0.2562981307321877
+loan_amount:log1p,-0.7600860827070716
+credit_score:raw,1.6666020675938245
+age,-0.11906798561748756
+years_employed,-0.22020064614195248
+credit_history_years,-0.13507989164706882
+defaults_on_file,-3.0282750505189697
+delinquencies_last_2yrs,-0.7646523045223558
+derogatory_marks,-0.5049314490043021
+years_employed:log1p,0.6474941610506538
+credit_history_years:log1p,0.8656255344182437
+occupation_status=Self-Employed,-0.017625179153603555
+occupation_status=Student,0.08866159006074795
+product_type=Line of Credit,-0.3506481034565352
+product_type=Personal Loan,-0.39708877929154046
+loan_intent=Debt Consolidation,-0.22971797833644378
+loan_intent=Education,0.9589233566905416
+loan_intent=Home Improvement,0.29728726980349457
+loan_intent=Medical,0.2954639884829722
+loan_intent=Personal,0.7211010188438612

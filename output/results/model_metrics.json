@@ -1,0 +1,39 @@
+{
+  "n_train": 40000,
+  "n_test": 10000,
+  "n_model_inputs": 26,
+  "approval_rate_data": 0.55046,
+  "baseline_logistic_5_raw": {
+    "accuracy": 0.781,
+    "auc": 0.8586860564619685,
+    "denial_rate": 0.4367
+  },
+  "logistic": {
+    "accuracy": 0.8627,
+    "auc": 0.937174234364755,
+    "denial_rate": 0.4348,
+    "monotone_in_design_vars": {
+      "annual_income": true,
+      "savings_assets": true,
+      "current_debt": true,
+      "loan_amount": true,
+      "credit_score": true
+    }
+  },
+  "relu_net": {
+    "hidden": [
+      16,
+      8
+    ],
+    "alpha": 0.01,
+    "epochs": 66,
+    "accuracy": 0.9072,
+    "auc": 0.9726535185426535,
+    "denial_rate": 0.4353
+  },
+  "test_denied": {
+    "logistic": 4348,
+    "relu_net": 4353,
+    "both": 3846
+  }
+}
