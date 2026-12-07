@@ -1,4 +1,5 @@
 # Loan Approval Algorithmic Recourse
+
 SYDE 411 Project
 Devon Kisob, Carter Lee, Lisa Zhao
 
@@ -7,18 +8,18 @@ Devon Kisob, Carter Lee, Lisa Zhao
 ```
 pip install -r requirements.txt
 python train_models.py --data Loan_approval_data_2025.csv
+python run_recourse.py --n 100 --check
 ```
 
 Data: "Realistic Loan Approval Dataset | US & Canada" (P. Patel, Kaggle, 2025).
 
 ## Current stage: approval models
 
-| File | Contents |
-|---|---|
-| `recourse/data.py` | Loads the CSV and builds the feature map shared by both models |
-| `recourse/models.py` | Logistic regression and a small ReLU network, stored as plain weight arrays for the MIP encoding |
-| `recourse/problem.py` | Percentile candidate grids and log-percentile cost (`ActionSpace`), the recourse MILP for either model in standard form (`build_instance` → `Instance`), and a `scipy.optimize.milp` reference solver |
-| `train_models.py` | Trains both models, writes `output/results/model_metrics.json`, `output/results/logistic_coefficients.csv` and `output/models/models.pkl` |
+| File                 | Contents                                                                                                                                  |
+| -------------------- | ----------------------------------------------------------------------------------------------------------------------------------------- |
+| `recourse/data.py`   | Loads the CSV and builds the feature map shared by both models                                                                            |
+| `recourse/models.py` | Logistic regression and a small ReLU network, stored as plain weight arrays for the MIP encoding                                          |
+| `train_models.py`    | Trains both models, writes `output/results/model_metrics.json`, `output/results/logistic_coefficients.csv` and `output/models/models.pkl` |
 
 ### Features
 
@@ -37,26 +38,26 @@ multiple-choice binary encoding of each design variable stays exact for both mod
 
 ### Results (seed 0, 40k train / 10k test)
 
-| Model | Accuracy | AUC |
-|---|---|---|
-| Logistic, 5 raw design variables (proposal) | 0.781 | 0.859 |
-| Logistic, full feature map | 0.863 | 0.937 |
-| ReLU net (16, 8) | 0.907 | 0.973 |
+| Model                                       | Accuracy | AUC   |
+| ------------------------------------------- | -------- | ----- |
+| Logistic, 5 raw design variables (proposal) | 0.781    | 0.859 |
+| Logistic, full feature map                  | 0.863    | 0.937 |
+| ReLU net (16, 8)                            | 0.907    | 0.973 |
 
-### Recourse MILP (`recourse/problem.py`)
+## Recourse: branch and bound
 
-Each design variable can only take values from a candidate grid: its current value plus the
-training-data percentiles (1% steps) in the allowed direction. Income, savings and credit score
-can only go up; debt and loan amount can only go down. One binary per candidate, exactly one per
-variable, and costs are exact at every grid point.
+| File                          | Contents                                                                                                                                                                                                              |
+| ----------------------------- | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| `optimization/bbm.py`         | LP-based branch and bound for 0-1 MILPs (LP relaxations with `scipy.optimize.linprog`), plus `solve_reference` with `scipy.optimize.milp` to check it                                                                 |
+| `optimization/formulation.py` | Log-percentile cost, candidate grid, and the MILP for one applicant and either model (big-M encoding for the ReLU net)                                                                                                |
+| `run_recourse.py`             | Solves a sample of test applicants denied by both models. Each run writes to its own folder `output/results/run_<date>_<time>_<models>/`: `recourse_<model>.csv`, `recourse_summary.json` and `recourse_history.json` |
 
-- **Logistic**: one linear approval constraint over the grid binaries (a multiple-choice knapsack).
-- **ReLU net**: adds a post-activation `h` and on/off binary `d` per hidden unit, linked by big-M
-  constraints whose M values come from interval bounds on each layer. Units that are always on or
-  always off for the applicant get `d` fixed through the variable bounds.
+Each design variable takes one value from a candidate grid (one per percentile point), in its
+allowed direction and inside the training range. Binary `v_jk` picks candidate k of variable j.
+The objective is the total log-percentile shift; the constraint is `logit >= 1e-4`. Branch and
+bound gives the global optimum on that grid, or proves that no change in the grid gets the
+applicant approved.
 
-```python
-space = ActionSpace(df.iloc[train_idx])
-inst = build_instance(model, feature_map, df.iloc[i], space)   # optional: max_changes=K, big_m=M
-sol = solve_reference(inst)                                    # relax=True for the LP bound
-```
+Options: `--n` (applicants to solve; 3846 = all denied by both models), `--models logistic
+relu_net`, `--time-limit` (seconds per applicant, default 120), `--check` (also solve with
+`scipy.optimize.milp` and compare).

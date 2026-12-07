@@ -1,0 +1,40 @@
+{
+  "settings": {
+    "models": [
+      "logistic"
+    ],
+    "n_applicants": 1000,
+    "seed": 0,
+    "time_limit": 120.0,
+    "check": false
+  },
+  "n_denied_by_both": 3846,
+  "models": {
+    "logistic": {
+      "applicants": 1000,
+      "status": {
+        "optimal": 1000
+      },
+      "nodes_median": 10.5,
+      "nodes_max": 116,
+      "seconds_median": 0.04327731250668876,
+      "seconds_max": 3.2810372079839,
+      "seconds_total": 95.16080057393992,
+      "gap_max": 0.0,
+      "warm_start_found": 920,
+      "cost_median": 0.6179151468864927,
+      "cost_mean": 1.5681666139449248,
+      "n_changed_mean": 2.276,
+      "changed_vars": {
+        "annual_income": 710,
+        "savings_assets": 22,
+        "current_debt": 533,
+        "loan_amount": 260,
+        "credit_score": 751
+      },
+      "all_solutions_approved": true,
+      "root_gap_median": 0.012102451038708434,
+      "warm_start_was_optimal": 209
+    }
+  }
+}
