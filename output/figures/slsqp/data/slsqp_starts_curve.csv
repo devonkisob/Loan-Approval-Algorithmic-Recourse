@@ -1,0 +1,121 @@
+panel,model,starts,share
+Exact optimum,Logistic regression,1,0.28
+Exact optimum,Logistic regression,2,0.33
+Exact optimum,Logistic regression,3,0.365
+Exact optimum,Logistic regression,4,0.39
+Exact optimum,Logistic regression,5,0.395
+Exact optimum,Logistic regression,6,0.415
+Exact optimum,Logistic regression,7,0.425
+Exact optimum,Logistic regression,8,0.43
+Exact optimum,Logistic regression,9,0.43
+Exact optimum,Logistic regression,10,0.44
+Exact optimum,Logistic regression,11,0.44
+Exact optimum,Logistic regression,12,0.445
+Exact optimum,Logistic regression,13,0.455
+Exact optimum,Logistic regression,14,0.455
+Exact optimum,Logistic regression,15,0.46
+Exact optimum,Logistic regression,16,0.46
+Exact optimum,Logistic regression,17,0.47
+Exact optimum,Logistic regression,18,0.47
+Exact optimum,Logistic regression,19,0.475
+Exact optimum,Logistic regression,20,0.48
+Exact optimum,Logistic regression,21,0.49
+Exact optimum,Logistic regression,22,0.49
+Exact optimum,Logistic regression,23,0.49
+Exact optimum,Logistic regression,24,0.5
+Exact optimum,Logistic regression,25,0.5
+Exact optimum,Logistic regression,26,0.5
+Exact optimum,Logistic regression,27,0.5
+Exact optimum,Logistic regression,28,0.51
+Exact optimum,Logistic regression,29,0.51
+Exact optimum,Logistic regression,30,0.51
+Within 1% of optimum,Logistic regression,1,0.535
+Within 1% of optimum,Logistic regression,2,0.62
+Within 1% of optimum,Logistic regression,3,0.64
+Within 1% of optimum,Logistic regression,4,0.675
+Within 1% of optimum,Logistic regression,5,0.68
+Within 1% of optimum,Logistic regression,6,0.695
+Within 1% of optimum,Logistic regression,7,0.7
+Within 1% of optimum,Logistic regression,8,0.705
+Within 1% of optimum,Logistic regression,9,0.705
+Within 1% of optimum,Logistic regression,10,0.715
+Within 1% of optimum,Logistic regression,11,0.715
+Within 1% of optimum,Logistic regression,12,0.715
+Within 1% of optimum,Logistic regression,13,0.72
+Within 1% of optimum,Logistic regression,14,0.72
+Within 1% of optimum,Logistic regression,15,0.725
+Within 1% of optimum,Logistic regression,16,0.725
+Within 1% of optimum,Logistic regression,17,0.73
+Within 1% of optimum,Logistic regression,18,0.73
+Within 1% of optimum,Logistic regression,19,0.73
+Within 1% of optimum,Logistic regression,20,0.73
+Within 1% of optimum,Logistic regression,21,0.735
+Within 1% of optimum,Logistic regression,22,0.735
+Within 1% of optimum,Logistic regression,23,0.735
+Within 1% of optimum,Logistic regression,24,0.74
+Within 1% of optimum,Logistic regression,25,0.74
+Within 1% of optimum,Logistic regression,26,0.74
+Within 1% of optimum,Logistic regression,27,0.74
+Within 1% of optimum,Logistic regression,28,0.745
+Within 1% of optimum,Logistic regression,29,0.745
+Within 1% of optimum,Logistic regression,30,0.745
+Exact optimum,ReLU net,1,0.5
+Exact optimum,ReLU net,2,0.5388888888888889
+Exact optimum,ReLU net,3,0.6
+Exact optimum,ReLU net,4,0.6
+Exact optimum,ReLU net,5,0.6333333333333333
+Exact optimum,ReLU net,6,0.6444444444444445
+Exact optimum,ReLU net,7,0.6666666666666666
+Exact optimum,ReLU net,8,0.6722222222222223
+Exact optimum,ReLU net,9,0.6777777777777778
+Exact optimum,ReLU net,10,0.6833333333333333
+Exact optimum,ReLU net,11,0.6944444444444444
+Exact optimum,ReLU net,12,0.6944444444444444
+Exact optimum,ReLU net,13,0.7
+Exact optimum,ReLU net,14,0.7055555555555556
+Exact optimum,ReLU net,15,0.7111111111111111
+Exact optimum,ReLU net,16,0.7111111111111111
+Exact optimum,ReLU net,17,0.7111111111111111
+Exact optimum,ReLU net,18,0.7222222222222222
+Exact optimum,ReLU net,19,0.7277777777777777
+Exact optimum,ReLU net,20,0.7333333333333333
+Exact optimum,ReLU net,21,0.7388888888888889
+Exact optimum,ReLU net,22,0.7388888888888889
+Exact optimum,ReLU net,23,0.7388888888888889
+Exact optimum,ReLU net,24,0.7388888888888889
+Exact optimum,ReLU net,25,0.7388888888888889
+Exact optimum,ReLU net,26,0.7388888888888889
+Exact optimum,ReLU net,27,0.7388888888888889
+Exact optimum,ReLU net,28,0.7388888888888889
+Exact optimum,ReLU net,29,0.7444444444444445
+Exact optimum,ReLU net,30,0.7444444444444445
+Within 1% of optimum,ReLU net,1,0.6666666666666666
+Within 1% of optimum,ReLU net,2,0.7611111111111111
+Within 1% of optimum,ReLU net,3,0.7944444444444444
+Within 1% of optimum,ReLU net,4,0.8
+Within 1% of optimum,ReLU net,5,0.8166666666666667
+Within 1% of optimum,ReLU net,6,0.8222222222222222
+Within 1% of optimum,ReLU net,7,0.8277777777777777
+Within 1% of optimum,ReLU net,8,0.8388888888888889
+Within 1% of optimum,ReLU net,9,0.85
+Within 1% of optimum,ReLU net,10,0.85
+Within 1% of optimum,ReLU net,11,0.8555555555555555
+Within 1% of optimum,ReLU net,12,0.8555555555555555
+Within 1% of optimum,ReLU net,13,0.8611111111111112
+Within 1% of optimum,ReLU net,14,0.8777777777777778
+Within 1% of optimum,ReLU net,15,0.8833333333333333
+Within 1% of optimum,ReLU net,16,0.8833333333333333
+Within 1% of optimum,ReLU net,17,0.8833333333333333
+Within 1% of optimum,ReLU net,18,0.8944444444444445
+Within 1% of optimum,ReLU net,19,0.8944444444444445
+Within 1% of optimum,ReLU net,20,0.8944444444444445
+Within 1% of optimum,ReLU net,21,0.9
+Within 1% of optimum,ReLU net,22,0.9
+Within 1% of optimum,ReLU net,23,0.9055555555555556
+Within 1% of optimum,ReLU net,24,0.9055555555555556
+Within 1% of optimum,ReLU net,25,0.9055555555555556
+Within 1% of optimum,ReLU net,26,0.9111111111111111
+Within 1% of optimum,ReLU net,27,0.9166666666666666
+Within 1% of optimum,ReLU net,28,0.9166666666666666
+Within 1% of optimum,ReLU net,29,0.9166666666666666
+Within 1% of optimum,ReLU net,30,0.9166666666666666

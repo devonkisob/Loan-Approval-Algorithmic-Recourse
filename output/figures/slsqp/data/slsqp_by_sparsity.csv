@@ -1,0 +1,9 @@
+features_changed,model,share_exact,applicants
+1,Logistic regression,0.6739130434782609,46
+2,Logistic regression,0.5432098765432098,81
+3,Logistic regression,0.43137254901960786,51
+4+,Logistic regression,0.22727272727272727,22
+1,ReLU net,0.8852459016393442,61
+2,ReLU net,0.7619047619047619,63
+3,ReLU net,0.8235294117647058,34
+4+,ReLU net,0.2,20
