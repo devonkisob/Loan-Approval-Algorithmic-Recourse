@@ -71,6 +71,7 @@ relu_net`, `--time-limit` (seconds per applicant, default 120), `--check` (also 
 
 ```
 python run_slsqp.py --n 200 --workers 8
+python plot_slsqp.py        # figures from the latest run -> output/figures/slsqp/
 ```
 
 Each variable moves continuously from its current value toward its training bound. Start 0 is

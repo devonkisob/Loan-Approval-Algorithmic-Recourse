@@ -1,0 +1,1605 @@
+panel,model,gap_pct,share
+Current values as the only start,Logistic regression,0.0,0.28
+Current values as the only start,Logistic regression,0.001,0.28
+Current values as the only start,Logistic regression,0.0010292747724096089,0.28
+Current values as the only start,Logistic regression,0.001059406557118851,0.28
+Current values as the only start,Logistic regression,0.0010904204429677527,0.28
+Current values as the only start,Logistic regression,0.0011223422532664173,0.28
+Current values as the only start,Logistic regression,0.0011551985672964792,0.28
+Current values as the only start,Logistic regression,0.0011890167424419898,0.28
+Current values as the only start,Logistic regression,0.0012238249369681924,0.28
+Current values as the only start,Logistic regression,0.0012596521334671401,0.28
+Current values as the only start,Logistic regression,0.001296528162989669,0.28
+Current values as the only start,Logistic regression,0.0013344837298838383,0.28
+Current values as the only start,Logistic regression,0.0013735504373605135,0.28
+Current values as the only start,Logistic regression,0.0014137608138073614,0.28
+Current values as the only start,Logistic regression,0.0014551483398731937,0.28
+Current values as the only start,Logistic regression,0.0014977474763452016,0.28
+Current values as the only start,Logistic regression,0.0015415936928422718,0.28
+Current values as the only start,Logistic regression,0.0015867234973483179,0.28
+Current values as the only start,Logistic regression,0.0016331744666101683,0.28
+Current values as the only start,Logistic regression,0.0016809852774253638,0.28
+Current values as the only start,Logistic regression,0.0017301957388458943,0.28
+Current values as the only start,Logistic regression,0.0017808468253246812,0.28
+Current values as the only start,Logistic regression,0.0018329807108324356,0.28
+Current values as the only start,Logistic regression,0.0018866408039732582,0.28
+Current values as the only start,Logistic regression,0.001941871784128255,0.28
+Current values as the only start,Logistic regression,0.0019987196386572507,0.28
+Current values as the only start,Logistic regression,0.0020572317011895574,0.28
+Current values as the only start,Logistic regression,0.002117456691035712,0.28
+Current values as the only start,Logistic regression,0.002179444753752986,0.28
+Current values as the only start,Logistic regression,0.0022432475028984203,0.28
+Current values as the only start,Logistic regression,0.0023089180630041927,0.28
+Current values as the only start,Logistic regression,0.002376511113811075,0.28
+Current values as the only start,Logistic regression,0.002446082935796798,0.28
+Current values as the only start,Logistic regression,0.0025176914570372772,0.28
+Current values as the only start,Logistic regression,0.00259139630143966,0.28
+Current values as the only start,Logistic regression,0.002667258838387405,0.28
+Current values as the only start,Logistic regression,0.0027453422338387145,0.28
+Current values as the only start,Logistic regression,0.002825711502920827,0.28
+Current values as the only start,Logistic regression,0.002908433564064048,0.28
+Current values as the only start,Logistic regression,0.0029935772947204905,0.28
+Current values as the only start,Logistic regression,0.003081213588714002,0.28
+Current values as the only start,Logistic regression,0.003171415415268999,0.28
+Current values as the only start,Logistic regression,0.0032642578797673237,0.28
+Current values as the only start,Logistic regression,0.003359818286283781,0.28
+Current values as the only start,Logistic regression,0.003458176201952381,0.28
+Current values as the only start,Logistic regression,0.003559413523216862,0.28
+Current values as the only start,Logistic regression,0.003663614544020716,0.28
+Current values as the only start,Logistic regression,0.0037708660259934555,0.28
+Current values as the only start,Logistic regression,0.00388125727069154,0.28
+Current values as the only start,Logistic regression,0.0039948801939541706,0.28
+Current values as the only start,Logistic regression,0.004111829402435829,0.28
+Current values as the only start,Logistic regression,0.004232202272379275,0.28
+Current values as the only start,Logistic regression,0.004356099030694608,0.28
+Current values as the only start,Logistic regression,0.0044836228384119055,0.28
+Current values as the only start,Logistic regression,0.004614879876576939,0.28
+Current values as the only start,Logistic regression,0.004749979434661412,0.28
+Current values as the only start,Logistic regression,0.004889034001561442,0.285
+Current values as the only start,Logistic regression,0.005032159359259993,0.285
+Current values as the only start,Logistic regression,0.005179474679231213,0.285
+Current values as the only start,Logistic regression,0.005331102621667033,0.285
+Current values as the only start,Logistic regression,0.005487169437608604,0.285
+Current values as the only start,Logistic regression,0.005647805074067557,0.285
+Current values as the only start,Logistic regression,0.005813143282224713,0.285
+Current values as the only start,Logistic regression,0.005983321728796289,0.285
+Current values as the only start,Logistic regression,0.006158482110660267,0.285
+Current values as the only start,Logistic regression,0.0063387702728384876,0.285
+Current values as the only start,Logistic regression,0.0065243363299326215,0.285
+Current values as the only start,Logistic regression,0.006715334791115142,0.285
+Current values as the only start,Logistic regression,0.006911924688779366,0.285
+Current values as the only start,Logistic regression,0.007114269710955731,0.285
+Current values as the only start,Logistic regression,0.007322538337604534,0.285
+Current values as the only start,Logistic regression,0.007536903980898541,0.285
+Current values as the only start,Logistic regression,0.007757545129612414,0.285
+Current values as the only start,Logistic regression,0.007984645497739086,0.285
+Current values as the only start,Logistic regression,0.008218394177456807,0.285
+Current values as the only start,Logistic regression,0.0084589857965743,0.285
+Current values as the only start,Logistic regression,0.008706620680585126,0.285
+Current values as the only start,Logistic regression,0.00896150501946605,0.285
+Current values as the only start,Logistic regression,0.009223851039358476,0.285
+Current values as the only start,Logistic regression,0.00949387717927583,0.285
+Current values as the only start,Logistic regression,0.00977180827298391,0.29
+Current values as the only start,Logistic regression,0.010057875736205835,0.29
+Current values as the only start,Logistic regression,0.010352317759307382,0.29
+Current values as the only start,Logistic regression,0.010655379505623053,0.29
+Current values as the only start,Logistic regression,0.010967313315588178,0.29
+Current values as the only start,Logistic regression,0.011288378916846888,0.29
+Current values as the only start,Logistic regression,0.011618843640511002,0.29
+Current values as the only start,Logistic regression,0.011958982643749793,0.29
+Current values as the only start,Logistic regression,0.012309079138896024,0.29
+Current values as the only start,Logistic regression,0.012669424629259064,0.29
+Current values as the only start,Logistic regression,0.013040319151841308,0.29
+Current values as the only start,Logistic regression,0.01342207152716012,0.29
+Current values as the only start,Logistic regression,0.013814999616383224,0.29
+Current values as the only start,Logistic regression,0.014219430585991668,0.29
+Current values as the only start,Logistic regression,0.014635701180190797,0.29
+Current values as the only start,Logistic regression,0.015064158001295926,0.29
+Current values as the only start,Logistic regression,0.015505157798326246,0.29
+Current values as the only start,Logistic regression,0.01595906776404731,0.29
+Current values as the only start,Logistic regression,0.01642626584070931,0.29
+Current values as the only start,Logistic regression,0.0169071410347358,0.29
+Current values as the only start,Logistic regression,0.01740209374062485,0.29
+Current values as the only start,Logistic regression,0.01791153607433231,0.29
+Current values as the only start,Logistic regression,0.018435892216414878,0.29
+Current values as the only start,Logistic regression,0.018975598765218503,0.29
+Current values as the only start,Logistic regression,0.01953110510040632,0.29
+Current values as the only start,Logistic regression,0.020102873757128856,0.29
+Current values as the only start,Logistic regression,0.02069138081114789,0.29
+Current values as the only start,Logistic regression,0.02129711627523478,0.29
+Current values as the only start,Logistic regression,0.021920584507173258,0.29
+Current values as the only start,Logistic regression,0.02256230462970634,0.29
+Current values as the only start,Logistic regression,0.023222810962777247,0.29
+Current values as the only start,Logistic regression,0.023902653468423917,0.29
+Current values as the only start,Logistic regression,0.024602398208697765,0.29
+Current values as the only start,Logistic regression,0.025322627816987946,0.29
+Current values as the only start,Logistic regression,0.026063941983143483,0.29
+Current values as the only start,Logistic regression,0.026826957952797246,0.29
+Current values as the only start,Logistic regression,0.02761231104130753,0.29
+Current values as the only start,Logistic regression,0.028420655162745122,0.29
+Current values as the only start,Logistic regression,0.029252663374366446,0.29
+Current values as the only start,Logistic regression,0.030109028437025925,0.29
+Current values as the only start,Logistic regression,0.030990463391994284,0.295
+Current values as the only start,Logistic regression,0.03189770215466321,0.295
+Current values as the only start,Logistic regression,0.03283150012563046,0.295
+Current values as the only start,Logistic regression,0.03379263481967431,0.295
+Current values as the only start,Logistic regression,0.0347819065131413,0.295
+Current values as the only start,Logistic regression,0.035800138910285786,0.295
+Current values as the only start,Logistic regression,0.03684817982911676,0.295
+Current values as the only start,Logistic regression,0.0379269019073225,0.295
+Current values as the only start,Logistic regression,0.0390372033288609,0.295
+Current values as the only start,Logistic regression,0.04018000857182091,0.295
+Current values as the only start,Logistic regression,0.04135626917817708,0.3
+Current values as the only start,Logistic regression,0.042566964546078716,0.3
+Current values as the only start,Logistic regression,0.04381310274533306,0.3
+Current values as the only start,Logistic regression,0.045095721356761466,0.3
+Current values as the only start,Logistic regression,0.046415888336127774,0.305
+Current values as the only start,Logistic regression,0.04777470290335773,0.305
+Current values as the only start,Logistic regression,0.049173296457790186,0.305
+Current values as the only start,Logistic regression,0.05061283352022219,0.305
+Current values as the only start,Logistic regression,0.05209451270253209,0.305
+Current values as the only start,Logistic regression,0.05361956770568817,0.305
+Current values as the only start,Logistic regression,0.0551892683469738,0.305
+Current values as the only start,Logistic regression,0.05680492161728426,0.305
+Current values as the only start,Logistic regression,0.05846787276937589,0.305
+Current values as the only start,Logistic regression,0.06017950643797334,0.305
+Current values as the only start,Logistic regression,0.06194124779266757,0.305
+Current values as the only start,Logistic regression,0.06375456372456506,0.305
+Current values as the only start,Logistic regression,0.06562096406767558,0.305
+Current values as the only start,Logistic regression,0.06754200285605587,0.305
+Current values as the only start,Logistic regression,0.06951927961775606,0.305
+Current values as the only start,Logistic regression,0.07155444070664578,0.305
+Current values as the only start,Logistic regression,0.07364918067322965,0.305
+Current values as the only start,Logistic regression,0.07580524367559262,0.305
+Current values as the only start,Logistic regression,0.07802442493165049,0.305
+Current values as the only start,Logistic regression,0.08030857221391513,0.305
+Current values as the only start,Logistic regression,0.08265958738801808,0.305
+Current values as the only start,Logistic regression,0.08507942799627444,0.305
+Current values as the only start,Logistic regression,0.08757010888760508,0.31
+Current values as the only start,Logistic regression,0.09013370389517433,0.315
+Current values as the only start,Logistic regression,0.0927723475631406,0.315
+Current values as the only start,Logistic regression,0.09548823692395667,0.315
+Current values as the only start,Logistic regression,0.09828363332770025,0.315
+Current values as the only start,Logistic regression,0.10116086432495808,0.315
+Current values as the only start,Logistic regression,0.10412232560483055,0.315
+Current values as the only start,Logistic regression,0.10717048298967104,0.315
+Current values as the only start,Logistic regression,0.1103078744882215,0.315
+Current values as the only start,Logistic regression,0.11353711240885178,0.315
+Current values as the only start,Logistic regression,0.11686088553466509,0.315
+Current values as the only start,Logistic regression,0.12028196136227776,0.315
+Current values as the only start,Logistic regression,0.12380318840613969,0.315
+Current values as the only start,Logistic regression,0.12742749857031335,0.315
+Current values as the only start,Logistic regression,0.131157909589685,0.315
+Current values as the only start,Logistic regression,0.13499752754264296,0.315
+Current values as the only start,Logistic regression,0.13894954943731375,0.325
+Current values as the only start,Logistic regression,0.1430172658735088,0.325
+Current values as the only start,Logistic regression,0.14720406378260015,0.33
+Current values as the only start,Logistic regression,0.1515134292476053,0.33
+Current values as the only start,Logistic regression,0.15594895040582815,0.335
+Current values as the only start,Logistic regression,0.16051432043647615,0.34
+Current values as the only start,Logistic regression,0.165213340635737,0.34
+Current values as the only start,Logistic regression,0.17004992358187923,0.34
+Current values as the only start,Logistic regression,0.17502809639301012,0.345
+Current values as the only start,Logistic regression,0.18015200408020238,0.345
+Current values as the only start,Logistic regression,0.18542591299878522,0.345
+Current values as the only start,Logistic regression,0.1908542144006686,0.345
+Current values as the only start,Logistic regression,0.19644142809066267,0.345
+Current values as the only start,Logistic regression,0.20219220618983536,0.35
+Current values as the only start,Logistic regression,0.2081113370090395,0.35
+Current values as the only start,Logistic regression,0.2142037490358383,0.35
+Current values as the only start,Logistic regression,0.22047451503814744,0.35
+Current values as the only start,Logistic regression,0.2269288562880081,0.35
+Current values as the only start,Logistic regression,0.23357214690901212,0.355
+Current values as the only start,Logistic regression,0.24040991835099718,0.36
+Current values as the only start,Logistic regression,0.247447863995735,0.36
+Current values as the only start,Logistic regression,0.25469184389745403,0.36
+Current values as the only start,Logistic regression,0.2621478896621356,0.365
+Current values as the only start,Logistic regression,0.2698222094696536,0.365
+Current values as the only start,Logistic regression,0.2777211932429355,0.365
+Current values as the only start,Logistic regression,0.28585141796844715,0.365
+Current values as the only start,Logistic regression,0.2942196531724374,0.365
+Current values as the only start,Logistic regression,0.3028328665574946,0.37
+Current values as the only start,Logistic regression,0.3116982298041143,0.37
+Current values as the only start,Logistic regression,0.32082312454210776,0.375
+Current values as the only start,Logistic regression,0.33021514849681755,0.375
+Current values as the only start,Logistic regression,0.3398821218152667,0.375
+Current values as the only start,Logistic regression,0.3498320935775036,0.375
+Current values as the only start,Logistic regression,0.360073348498562,0.385
+Current values as the only start,Logistic regression,0.3706144138266228,0.39
+Current values as the only start,Logistic regression,0.38146406644311776,0.39
+Current values as the only start,Logistic regression,0.3926313401706836,0.39
+Current values as the only start,Logistic regression,0.40412553329506,0.39
+Current values as the only start,Logistic regression,0.4159562163071847,0.395
+Current values as the only start,Logistic regression,0.42813323987193913,0.395
+Current values as the only start,Logistic regression,0.4406667430301786,0.4
+Current values as the only start,Logistic regression,0.45356716164087024,0.4
+Current values as the only start,Logistic regression,0.46684523707037895,0.4
+Current values as the only start,Logistic regression,0.48051202513612423,0.405
+Current values as the only start,Logistic regression,0.494578905312064,0.41
+Current values as the only start,Logistic regression,0.5090575902036681,0.415
+Current values as the only start,Logistic regression,0.5239601353002644,0.415
+Current values as the only start,Logistic regression,0.539298949012887,0.415
+Current values as the only start,Logistic regression,0.5550868030059806,0.43
+Current values as the only start,Logistic regression,0.571336842831558,0.445
+Current values as the only start,Logistic regression,0.5880625988746757,0.45
+Current values as the only start,Logistic regression,0.6052779976193349,0.46
+Current values as the only start,Logistic regression,0.622997373244184,0.46
+Current values as the only start,Logistic regression,0.6412354795576917,0.46
+Current values as the only start,Logistic regression,0.6600075022827095,0.47
+Current values as the only start,Logistic regression,0.6793290717006696,0.475
+Current values as the only start,Logistic regression,0.6992162756659375,0.475
+Current values as the only start,Logistic regression,0.7196856730011514,0.48
+Current values as the only start,Logistic regression,0.7407543072847163,0.48
+Current values as the only start,Logistic regression,0.7624397210419138,0.48
+Current values as the only start,Logistic regression,0.7847599703514607,0.49
+Current values as the only start,Logistic regression,0.8077336398796711,0.495
+Current values as the only start,Logistic regression,0.8313798583547334,0.505
+Current values as the only start,Logistic regression,0.8557183144940002,0.515
+Current values as the only start,Logistic regression,0.8807692733975462,0.52
+Current values as the only start,Logistic regression,0.9065535934216359,0.52
+Current values as the only start,Logistic regression,0.9330927435461663,0.525
+Current values as the only start,Logistic regression,0.9604088212505378,0.53
+Current values as the only start,Logistic regression,0.9885245709128271,0.535
+Current values as the only start,Logistic regression,1.0174634027476064,0.535
+Current values as the only start,Logistic regression,1.0472494122981486,0.535
+Current values as the only start,Logistic regression,1.0779074004992726,0.545
+Current values as the only start,Logistic regression,1.1094628943275218,0.545
+Current values as the only start,Logistic regression,1.1419421680558648,0.55
+Current values as the only start,Logistic regression,1.1753722651306355,0.55
+Current values as the only start,Logistic regression,1.2097810206889013,0.55
+Current values as the only start,Logistic regression,1.245197084735032,0.55
+Current values as the only start,Logistic regression,1.2816499459957584,0.555
+Current values as the only start,Logistic regression,1.3191699564735717,0.56
+Current values as the only start,Logistic regression,1.3577883567189277,0.565
+Current values as the only start,Logistic regression,1.3975373018422912,0.575
+Current values as the only start,Logistic regression,1.438449888287663,0.58
+Current values as the only start,Logistic regression,1.48056018138991,0.59
+Current values as the only start,Logistic regression,1.523903243738829,0.605
+Current values as the only start,Logistic regression,1.5685151643735462,0.61
+Current values as the only start,Logistic regression,1.6144330888316019,0.61
+Current values as the only start,Logistic regression,1.661695250077689,0.615
+Current values as the only start,Logistic regression,1.7103410003378396,0.625
+Current values as the only start,Logistic regression,1.7604108438655526,0.625
+Current values as the only start,Logistic regression,1.8119464706671222,0.645
+Current values as the only start,Logistic regression,1.8649907912142962,0.655
+Current values as the only start,Logistic regression,1.919587972173111,0.66
+Current values as the only start,Logistic regression,1.9757834731786994,0.67
+Current values as the only start,Logistic regression,2.0336240846866724,0.67
+Current values as the only start,Logistic regression,2.0931579669325737,0.68
+Current values as the only start,Logistic regression,2.154434690031882,0.685
+Current values as the only start,Logistic regression,2.2175052752539317,0.685
+Current values as the only start,Logistic regression,2.2824222375040977,0.695
+Current values as the only start,Logistic regression,2.349239629049658,0.695
+Current values as the only start,Logistic regression,2.4180130845257204,0.7
+Current values as the only start,Logistic regression,2.4887998672586646,0.71
+Current values as the only start,Logistic regression,2.561658916945727,0.715
+Current values as the only start,Logistic regression,2.636650898730358,0.725
+Current values as the only start,Logistic regression,2.713838253714277,0.73
+Current values as the only start,Logistic regression,2.793285250948253,0.74
+Current values as the only start,Logistic regression,2.8750580409448774,0.74
+Current values as the only start,Logistic regression,2.9592247107579546,0.75
+Current values as the only start,Logistic regression,3.0458553406742843,0.765
+Current values as the only start,Logistic regression,3.1350220625651124,0.765
+Current values as the only start,Logistic regression,3.2267991199458086,0.77
+Current values as the only start,Logistic regression,3.321262929793748,0.77
+Current values as the only start,Logistic regression,3.418492146175927,0.775
+Current values as the only start,Logistic regression,3.518567725739263,0.775
+Current values as the only start,Logistic regression,3.6215729951180746,0.775
+Current values as the only start,Logistic regression,3.727593720314938,0.775
+Current values as the only start,Logistic regression,3.836718178112645,0.785
+Current values as the only start,Logistic regression,3.949037229576698,0.785
+Current values as the only start,Logistic regression,4.064644395709628,0.79
+Current values as the only start,Logistic regression,4.183635935320019,0.795
+Current values as the only start,Logistic regression,4.306110925171169,0.795
+Current values as the only start,Logistic regression,4.432171342476085,0.795
+Current values as the only start,Logistic regression,4.561922149807459,0.795
+Current values as the only start,Logistic regression,4.695471382493426,0.795
+Current values as the only start,Logistic regression,4.832930238571752,0.8
+Current values as the only start,Logistic regression,4.974413171377452,0.81
+Current values as the only start,Logistic regression,5.120037984840887,0.815
+Current values as the only start,Logistic regression,5.269925931575656,0.82
+Current values as the only start,Logistic regression,5.424201813838024,0.82
+Current values as the only start,Logistic regression,5.58299408744192,0.82
+Current values as the only start,Logistic regression,5.746434968715974,0.82
+Current values as the only start,Logistic regression,5.9146605445917455,0.82
+Current values as the only start,Logistic regression,6.087810885914762,0.82
+Current values as the only start,Logistic regression,6.2660301640726495,0.82
+Current values as the only start,Logistic regression,6.449466771037621,0.82
+Current values as the only start,Logistic regression,6.638273442923081,0.82
+Current values as the only start,Logistic regression,6.832607387157398,0.82
+Current values as the only start,Logistic regression,7.032630413380644,0.82
+Current values as the only start,Logistic regression,7.238509068173248,0.82
+Current values as the only start,Logistic regression,7.45041477372891,0.825
+Current values as the only start,Logistic regression,7.66852397058701,0.825
+Current values as the only start,Logistic regression,7.893018264543567,0.825
+Current values as the only start,Logistic regression,8.124084577862966,0.83
+Current values as the only start,Logistic regression,8.361915304916318,0.835
+Current values as the only start,Logistic regression,8.606708472376159,0.84
+Current values as the only start,Logistic regression,8.858667904100823,0.845
+Current values as the only start,Logistic regression,9.118003390845681,0.845
+Current values as the only start,Logistic regression,9.38493086494272,0.845
+Current values as the only start,Logistic regression,9.659672580093833,0.845
+Current values as the only start,Logistic regression,9.942457296427408,0.845
+Current values as the only start,Logistic regression,10.233520470972575,0.845
+Current values as the only start,Logistic regression,10.53310445370936,0.845
+Current values as the only start,Logistic regression,10.84145868935835,0.85
+Current values as the only start,Logistic regression,11.15883992507748,0.85
+Current values as the only start,Logistic regression,11.485512424239369,0.85
+Current values as the only start,Logistic regression,11.821748186466722,0.86
+Current values as the only start,Logistic regression,12.16782717410923,0.865
+Current values as the only start,Logistic regression,12.52403754535072,0.865
+Current values as the only start,Logistic regression,12.890675894140244,0.865
+Current values as the only start,Logistic regression,13.268047497147244,0.865
+Current values as the only start,Logistic regression,13.656466567946095,0.865
+Current values as the only start,Logistic regression,14.056256518642137,0.865
+Current values as the only start,Logistic regression,14.46775022915648,0.865
+Current values as the only start,Logistic regression,14.891290324394086,0.865
+Current values as the only start,Logistic regression,15.32722945952612,0.865
+Current values as the only start,Logistic regression,15.775930613623613,0.87
+Current values as the only start,Logistic regression,16.23776739188721,0.875
+Current values as the only start,Logistic regression,16.713124336724857,0.875
+Current values as the only start,Logistic regression,17.20239724793599,0.875
+Current values as the only start,Logistic regression,17.70599351226898,0.875
+Current values as the only start,Logistic regression,18.224332442626647,0.875
+Current values as the only start,Logistic regression,18.75784562720161,0.875
+Current values as the only start,Logistic regression,19.306977288832496,0.875
+Current values as the only start,Logistic regression,19.872184654880535,0.88
+Current values as the only start,Logistic regression,20.453938337933902,0.88
+Current values as the only start,Logistic regression,21.05272272765707,0.88
+Current values as the only start,Logistic regression,21.66903639411181,0.885
+Current values as the only start,Logistic regression,22.30339250288494,0.885
+Current values as the only start,Logistic regression,22.956319242369098,0.89
+Current values as the only start,Logistic regression,23.628360263551752,0.89
+Current values as the only start,Logistic regression,24.32007513267945,0.89
+Current values as the only start,Logistic regression,25.032039797173255,0.89
+Current values as the only start,Logistic regression,25.764847065183744,0.9
+Current values as the only start,Logistic regression,26.51910709918535,0.9
+Current values as the only start,Logistic regression,27.295447924020074,0.9
+Current values as the only start,Logistic regression,28.094515949814063,0.9
+Current values as the only start,Logistic regression,28.916976510202964,0.9
+Current values as the only start,Logistic regression,29.763514416313193,0.9
+Current values as the only start,Logistic regression,30.63483452696084,0.9
+Current values as the only start,Logistic regression,31.531662335543615,0.9
+Current values as the only start,Logistic regression,32.454744574113256,0.9
+Current values as the only start,Logistic regression,33.404849835132445,0.91
+Current values as the only start,Logistic regression,34.38276921143307,0.91
+Current values as the only start,Logistic regression,35.389316954909845,0.92
+Current values as the only start,Logistic regression,36.42533115449638,0.925
+Current values as the only start,Logistic regression,37.491674433988855,0.93
+Current values as the only start,Logistic regression,38.58923467029899,0.93
+Current values as the only start,Logistic regression,39.71892573273302,0.93
+Current values as the only start,Logistic regression,40.8816882439129,0.93
+Current values as the only start,Logistic regression,42.07849036297398,0.935
+Current values as the only start,Logistic regression,43.31032859169001,0.935
+Current values as the only start,Logistic regression,44.578228604197065,0.945
+Current values as the only start,Logistic regression,45.8832461010084,0.945
+Current values as the only start,Logistic regression,47.226467688029544,0.95
+Current values as the only start,Logistic regression,48.60901178130631,0.95
+Current values as the only start,Logistic regression,50.03202953825999,0.95
+Current values as the only start,Logistic regression,51.49670581618343,0.95
+Current values as the only start,Logistic regression,53.004260158796725,0.95
+Current values as the only start,Logistic regression,54.555947811685144,0.955
+Current values as the only start,Logistic regression,56.15306076746267,0.955
+Current values as the only start,Logistic regression,57.79692884153313,0.955
+Current values as the only start,Logistic regression,59.48892077934331,0.96
+Current values as the only start,Logistic regression,61.23044539605178,0.97
+Current values as the only start,Logistic regression,63.02295274956024,0.97
+Current values as the only start,Logistic regression,64.86793534788508,0.975
+Current values as the only start,Logistic regression,66.76692939187556,0.975
+Current values as the only start,Logistic regression,68.72151605431122,0.975
+Current values as the only start,Logistic regression,70.73332279644438,0.98
+Current values as the only start,Logistic regression,72.80402472308562,0.98
+Current values as the only start,Logistic regression,74.93534597735756,0.98
+Current values as the only start,Logistic regression,77.12906117627992,0.985
+Current values as the only start,Logistic regression,79.38699688838224,0.99
+Current values as the only start,Logistic regression,81.71103315457187,0.99
+Current values as the only start,Logistic regression,84.10310505352605,0.99
+Current values as the only start,Logistic regression,86.56520431290936,0.995
+Current values as the only start,Logistic regression,89.09938096776098,0.995
+Current values as the only start,Logistic regression,91.70774506742931,0.995
+Current values as the only start,Logistic regression,94.39246843247663,0.995
+Current values as the only start,Logistic regression,97.15578646301847,0.995
+Current values as the only start,Logistic regression,100.0,0.995
+Current values as the only start,ReLU net,0.0,0.5
+Current values as the only start,ReLU net,0.001,0.5
+Current values as the only start,ReLU net,0.0010292747724096089,0.5
+Current values as the only start,ReLU net,0.001059406557118851,0.5
+Current values as the only start,ReLU net,0.0010904204429677527,0.5
+Current values as the only start,ReLU net,0.0011223422532664173,0.5
+Current values as the only start,ReLU net,0.0011551985672964792,0.5
+Current values as the only start,ReLU net,0.0011890167424419898,0.5
+Current values as the only start,ReLU net,0.0012238249369681924,0.5
+Current values as the only start,ReLU net,0.0012596521334671401,0.5
+Current values as the only start,ReLU net,0.001296528162989669,0.5
+Current values as the only start,ReLU net,0.0013344837298838383,0.5
+Current values as the only start,ReLU net,0.0013735504373605135,0.5
+Current values as the only start,ReLU net,0.0014137608138073614,0.5
+Current values as the only start,ReLU net,0.0014551483398731937,0.5
+Current values as the only start,ReLU net,0.0014977474763452016,0.5
+Current values as the only start,ReLU net,0.0015415936928422718,0.5
+Current values as the only start,ReLU net,0.0015867234973483179,0.5
+Current values as the only start,ReLU net,0.0016331744666101683,0.5
+Current values as the only start,ReLU net,0.0016809852774253638,0.5
+Current values as the only start,ReLU net,0.0017301957388458943,0.5
+Current values as the only start,ReLU net,0.0017808468253246812,0.5
+Current values as the only start,ReLU net,0.0018329807108324356,0.5
+Current values as the only start,ReLU net,0.0018866408039732582,0.5
+Current values as the only start,ReLU net,0.001941871784128255,0.5
+Current values as the only start,ReLU net,0.0019987196386572507,0.5
+Current values as the only start,ReLU net,0.0020572317011895574,0.5
+Current values as the only start,ReLU net,0.002117456691035712,0.5
+Current values as the only start,ReLU net,0.002179444753752986,0.5
+Current values as the only start,ReLU net,0.0022432475028984203,0.5
+Current values as the only start,ReLU net,0.0023089180630041927,0.5
+Current values as the only start,ReLU net,0.002376511113811075,0.5
+Current values as the only start,ReLU net,0.002446082935796798,0.5
+Current values as the only start,ReLU net,0.0025176914570372772,0.5
+Current values as the only start,ReLU net,0.00259139630143966,0.5
+Current values as the only start,ReLU net,0.002667258838387405,0.5
+Current values as the only start,ReLU net,0.0027453422338387145,0.5
+Current values as the only start,ReLU net,0.002825711502920827,0.5
+Current values as the only start,ReLU net,0.002908433564064048,0.5
+Current values as the only start,ReLU net,0.0029935772947204905,0.5
+Current values as the only start,ReLU net,0.003081213588714002,0.5
+Current values as the only start,ReLU net,0.003171415415268999,0.5
+Current values as the only start,ReLU net,0.0032642578797673237,0.5
+Current values as the only start,ReLU net,0.003359818286283781,0.5
+Current values as the only start,ReLU net,0.003458176201952381,0.5
+Current values as the only start,ReLU net,0.003559413523216862,0.5
+Current values as the only start,ReLU net,0.003663614544020716,0.5
+Current values as the only start,ReLU net,0.0037708660259934555,0.5
+Current values as the only start,ReLU net,0.00388125727069154,0.5
+Current values as the only start,ReLU net,0.0039948801939541706,0.5
+Current values as the only start,ReLU net,0.004111829402435829,0.5
+Current values as the only start,ReLU net,0.004232202272379275,0.5
+Current values as the only start,ReLU net,0.004356099030694608,0.5
+Current values as the only start,ReLU net,0.0044836228384119055,0.5
+Current values as the only start,ReLU net,0.004614879876576939,0.5
+Current values as the only start,ReLU net,0.004749979434661412,0.5
+Current values as the only start,ReLU net,0.004889034001561442,0.5
+Current values as the only start,ReLU net,0.005032159359259993,0.5
+Current values as the only start,ReLU net,0.005179474679231213,0.5
+Current values as the only start,ReLU net,0.005331102621667033,0.5055555555555555
+Current values as the only start,ReLU net,0.005487169437608604,0.5055555555555555
+Current values as the only start,ReLU net,0.005647805074067557,0.5055555555555555
+Current values as the only start,ReLU net,0.005813143282224713,0.5055555555555555
+Current values as the only start,ReLU net,0.005983321728796289,0.5055555555555555
+Current values as the only start,ReLU net,0.006158482110660267,0.5055555555555555
+Current values as the only start,ReLU net,0.0063387702728384876,0.5055555555555555
+Current values as the only start,ReLU net,0.0065243363299326215,0.5055555555555555
+Current values as the only start,ReLU net,0.006715334791115142,0.5055555555555555
+Current values as the only start,ReLU net,0.006911924688779366,0.5055555555555555
+Current values as the only start,ReLU net,0.007114269710955731,0.5055555555555555
+Current values as the only start,ReLU net,0.007322538337604534,0.5055555555555555
+Current values as the only start,ReLU net,0.007536903980898541,0.5055555555555555
+Current values as the only start,ReLU net,0.007757545129612414,0.5055555555555555
+Current values as the only start,ReLU net,0.007984645497739086,0.5055555555555555
+Current values as the only start,ReLU net,0.008218394177456807,0.5055555555555555
+Current values as the only start,ReLU net,0.0084589857965743,0.5055555555555555
+Current values as the only start,ReLU net,0.008706620680585126,0.5055555555555555
+Current values as the only start,ReLU net,0.00896150501946605,0.5055555555555555
+Current values as the only start,ReLU net,0.009223851039358476,0.5055555555555555
+Current values as the only start,ReLU net,0.00949387717927583,0.5055555555555555
+Current values as the only start,ReLU net,0.00977180827298391,0.5055555555555555
+Current values as the only start,ReLU net,0.010057875736205835,0.5055555555555555
+Current values as the only start,ReLU net,0.010352317759307382,0.5055555555555555
+Current values as the only start,ReLU net,0.010655379505623053,0.5055555555555555
+Current values as the only start,ReLU net,0.010967313315588178,0.5055555555555555
+Current values as the only start,ReLU net,0.011288378916846888,0.5055555555555555
+Current values as the only start,ReLU net,0.011618843640511002,0.5055555555555555
+Current values as the only start,ReLU net,0.011958982643749793,0.5055555555555555
+Current values as the only start,ReLU net,0.012309079138896024,0.5055555555555555
+Current values as the only start,ReLU net,0.012669424629259064,0.5055555555555555
+Current values as the only start,ReLU net,0.013040319151841308,0.5055555555555555
+Current values as the only start,ReLU net,0.01342207152716012,0.5055555555555555
+Current values as the only start,ReLU net,0.013814999616383224,0.5055555555555555
+Current values as the only start,ReLU net,0.014219430585991668,0.5055555555555555
+Current values as the only start,ReLU net,0.014635701180190797,0.5055555555555555
+Current values as the only start,ReLU net,0.015064158001295926,0.5055555555555555
+Current values as the only start,ReLU net,0.015505157798326246,0.5055555555555555
+Current values as the only start,ReLU net,0.01595906776404731,0.5055555555555555
+Current values as the only start,ReLU net,0.01642626584070931,0.5055555555555555
+Current values as the only start,ReLU net,0.0169071410347358,0.5055555555555555
+Current values as the only start,ReLU net,0.01740209374062485,0.5055555555555555
+Current values as the only start,ReLU net,0.01791153607433231,0.5055555555555555
+Current values as the only start,ReLU net,0.018435892216414878,0.5055555555555555
+Current values as the only start,ReLU net,0.018975598765218503,0.5111111111111111
+Current values as the only start,ReLU net,0.01953110510040632,0.5111111111111111
+Current values as the only start,ReLU net,0.020102873757128856,0.5111111111111111
+Current values as the only start,ReLU net,0.02069138081114789,0.5111111111111111
+Current values as the only start,ReLU net,0.02129711627523478,0.5111111111111111
+Current values as the only start,ReLU net,0.021920584507173258,0.5111111111111111
+Current values as the only start,ReLU net,0.02256230462970634,0.5111111111111111
+Current values as the only start,ReLU net,0.023222810962777247,0.5111111111111111
+Current values as the only start,ReLU net,0.023902653468423917,0.5111111111111111
+Current values as the only start,ReLU net,0.024602398208697765,0.5111111111111111
+Current values as the only start,ReLU net,0.025322627816987946,0.5111111111111111
+Current values as the only start,ReLU net,0.026063941983143483,0.5111111111111111
+Current values as the only start,ReLU net,0.026826957952797246,0.5166666666666667
+Current values as the only start,ReLU net,0.02761231104130753,0.5166666666666667
+Current values as the only start,ReLU net,0.028420655162745122,0.5166666666666667
+Current values as the only start,ReLU net,0.029252663374366446,0.5166666666666667
+Current values as the only start,ReLU net,0.030109028437025925,0.5166666666666667
+Current values as the only start,ReLU net,0.030990463391994284,0.5166666666666667
+Current values as the only start,ReLU net,0.03189770215466321,0.5166666666666667
+Current values as the only start,ReLU net,0.03283150012563046,0.5166666666666667
+Current values as the only start,ReLU net,0.03379263481967431,0.5166666666666667
+Current values as the only start,ReLU net,0.0347819065131413,0.5166666666666667
+Current values as the only start,ReLU net,0.035800138910285786,0.5166666666666667
+Current values as the only start,ReLU net,0.03684817982911676,0.5166666666666667
+Current values as the only start,ReLU net,0.0379269019073225,0.5166666666666667
+Current values as the only start,ReLU net,0.0390372033288609,0.5166666666666667
+Current values as the only start,ReLU net,0.04018000857182091,0.5166666666666667
+Current values as the only start,ReLU net,0.04135626917817708,0.5166666666666667
+Current values as the only start,ReLU net,0.042566964546078716,0.5166666666666667
+Current values as the only start,ReLU net,0.04381310274533306,0.5166666666666667
+Current values as the only start,ReLU net,0.045095721356761466,0.5166666666666667
+Current values as the only start,ReLU net,0.046415888336127774,0.5166666666666667
+Current values as the only start,ReLU net,0.04777470290335773,0.5166666666666667
+Current values as the only start,ReLU net,0.049173296457790186,0.5166666666666667
+Current values as the only start,ReLU net,0.05061283352022219,0.5166666666666667
+Current values as the only start,ReLU net,0.05209451270253209,0.5222222222222223
+Current values as the only start,ReLU net,0.05361956770568817,0.5222222222222223
+Current values as the only start,ReLU net,0.0551892683469738,0.5222222222222223
+Current values as the only start,ReLU net,0.05680492161728426,0.5222222222222223
+Current values as the only start,ReLU net,0.05846787276937589,0.5222222222222223
+Current values as the only start,ReLU net,0.06017950643797334,0.5222222222222223
+Current values as the only start,ReLU net,0.06194124779266757,0.5277777777777778
+Current values as the only start,ReLU net,0.06375456372456506,0.5277777777777778
+Current values as the only start,ReLU net,0.06562096406767558,0.5277777777777778
+Current values as the only start,ReLU net,0.06754200285605587,0.5277777777777778
+Current values as the only start,ReLU net,0.06951927961775606,0.5277777777777778
+Current values as the only start,ReLU net,0.07155444070664578,0.5277777777777778
+Current values as the only start,ReLU net,0.07364918067322965,0.5277777777777778
+Current values as the only start,ReLU net,0.07580524367559262,0.5277777777777778
+Current values as the only start,ReLU net,0.07802442493165049,0.5277777777777778
+Current values as the only start,ReLU net,0.08030857221391513,0.5277777777777778
+Current values as the only start,ReLU net,0.08265958738801808,0.5277777777777778
+Current values as the only start,ReLU net,0.08507942799627444,0.5277777777777778
+Current values as the only start,ReLU net,0.08757010888760508,0.5277777777777778
+Current values as the only start,ReLU net,0.09013370389517433,0.5277777777777778
+Current values as the only start,ReLU net,0.0927723475631406,0.5388888888888889
+Current values as the only start,ReLU net,0.09548823692395667,0.5444444444444444
+Current values as the only start,ReLU net,0.09828363332770025,0.5444444444444444
+Current values as the only start,ReLU net,0.10116086432495808,0.5444444444444444
+Current values as the only start,ReLU net,0.10412232560483055,0.5444444444444444
+Current values as the only start,ReLU net,0.10717048298967104,0.5444444444444444
+Current values as the only start,ReLU net,0.1103078744882215,0.5444444444444444
+Current values as the only start,ReLU net,0.11353711240885178,0.5444444444444444
+Current values as the only start,ReLU net,0.11686088553466509,0.5444444444444444
+Current values as the only start,ReLU net,0.12028196136227776,0.5444444444444444
+Current values as the only start,ReLU net,0.12380318840613969,0.5444444444444444
+Current values as the only start,ReLU net,0.12742749857031335,0.5444444444444444
+Current values as the only start,ReLU net,0.131157909589685,0.5444444444444444
+Current values as the only start,ReLU net,0.13499752754264296,0.5444444444444444
+Current values as the only start,ReLU net,0.13894954943731375,0.5444444444444444
+Current values as the only start,ReLU net,0.1430172658735088,0.5444444444444444
+Current values as the only start,ReLU net,0.14720406378260015,0.55
+Current values as the only start,ReLU net,0.1515134292476053,0.55
+Current values as the only start,ReLU net,0.15594895040582815,0.55
+Current values as the only start,ReLU net,0.16051432043647615,0.55
+Current values as the only start,ReLU net,0.165213340635737,0.5555555555555556
+Current values as the only start,ReLU net,0.17004992358187923,0.5555555555555556
+Current values as the only start,ReLU net,0.17502809639301012,0.5555555555555556
+Current values as the only start,ReLU net,0.18015200408020238,0.5555555555555556
+Current values as the only start,ReLU net,0.18542591299878522,0.5555555555555556
+Current values as the only start,ReLU net,0.1908542144006686,0.5555555555555556
+Current values as the only start,ReLU net,0.19644142809066267,0.5555555555555556
+Current values as the only start,ReLU net,0.20219220618983536,0.5555555555555556
+Current values as the only start,ReLU net,0.2081113370090395,0.5555555555555556
+Current values as the only start,ReLU net,0.2142037490358383,0.5611111111111111
+Current values as the only start,ReLU net,0.22047451503814744,0.5611111111111111
+Current values as the only start,ReLU net,0.2269288562880081,0.5611111111111111
+Current values as the only start,ReLU net,0.23357214690901212,0.5611111111111111
+Current values as the only start,ReLU net,0.24040991835099718,0.5611111111111111
+Current values as the only start,ReLU net,0.247447863995735,0.5611111111111111
+Current values as the only start,ReLU net,0.25469184389745403,0.5611111111111111
+Current values as the only start,ReLU net,0.2621478896621356,0.5611111111111111
+Current values as the only start,ReLU net,0.2698222094696536,0.5611111111111111
+Current values as the only start,ReLU net,0.2777211932429355,0.5611111111111111
+Current values as the only start,ReLU net,0.28585141796844715,0.5611111111111111
+Current values as the only start,ReLU net,0.2942196531724374,0.5611111111111111
+Current values as the only start,ReLU net,0.3028328665574946,0.5611111111111111
+Current values as the only start,ReLU net,0.3116982298041143,0.5611111111111111
+Current values as the only start,ReLU net,0.32082312454210776,0.5611111111111111
+Current values as the only start,ReLU net,0.33021514849681755,0.5611111111111111
+Current values as the only start,ReLU net,0.3398821218152667,0.5611111111111111
+Current values as the only start,ReLU net,0.3498320935775036,0.5611111111111111
+Current values as the only start,ReLU net,0.360073348498562,0.5611111111111111
+Current values as the only start,ReLU net,0.3706144138266228,0.5611111111111111
+Current values as the only start,ReLU net,0.38146406644311776,0.5722222222222222
+Current values as the only start,ReLU net,0.3926313401706836,0.5777777777777777
+Current values as the only start,ReLU net,0.40412553329506,0.5833333333333334
+Current values as the only start,ReLU net,0.4159562163071847,0.5833333333333334
+Current values as the only start,ReLU net,0.42813323987193913,0.5833333333333334
+Current values as the only start,ReLU net,0.4406667430301786,0.5833333333333334
+Current values as the only start,ReLU net,0.45356716164087024,0.5888888888888889
+Current values as the only start,ReLU net,0.46684523707037895,0.5888888888888889
+Current values as the only start,ReLU net,0.48051202513612423,0.5888888888888889
+Current values as the only start,ReLU net,0.494578905312064,0.5888888888888889
+Current values as the only start,ReLU net,0.5090575902036681,0.5888888888888889
+Current values as the only start,ReLU net,0.5239601353002644,0.5888888888888889
+Current values as the only start,ReLU net,0.539298949012887,0.6
+Current values as the only start,ReLU net,0.5550868030059806,0.6055555555555555
+Current values as the only start,ReLU net,0.571336842831558,0.6166666666666667
+Current values as the only start,ReLU net,0.5880625988746757,0.6277777777777778
+Current values as the only start,ReLU net,0.6052779976193349,0.6277777777777778
+Current values as the only start,ReLU net,0.622997373244184,0.6277777777777778
+Current values as the only start,ReLU net,0.6412354795576917,0.6277777777777778
+Current values as the only start,ReLU net,0.6600075022827095,0.6277777777777778
+Current values as the only start,ReLU net,0.6793290717006696,0.6333333333333333
+Current values as the only start,ReLU net,0.6992162756659375,0.6333333333333333
+Current values as the only start,ReLU net,0.7196856730011514,0.6333333333333333
+Current values as the only start,ReLU net,0.7407543072847163,0.6333333333333333
+Current values as the only start,ReLU net,0.7624397210419138,0.6444444444444445
+Current values as the only start,ReLU net,0.7847599703514607,0.6444444444444445
+Current values as the only start,ReLU net,0.8077336398796711,0.65
+Current values as the only start,ReLU net,0.8313798583547334,0.65
+Current values as the only start,ReLU net,0.8557183144940002,0.6555555555555556
+Current values as the only start,ReLU net,0.8807692733975462,0.6611111111111111
+Current values as the only start,ReLU net,0.9065535934216359,0.6666666666666666
+Current values as the only start,ReLU net,0.9330927435461663,0.6666666666666666
+Current values as the only start,ReLU net,0.9604088212505378,0.6666666666666666
+Current values as the only start,ReLU net,0.9885245709128271,0.6666666666666666
+Current values as the only start,ReLU net,1.0174634027476064,0.6666666666666666
+Current values as the only start,ReLU net,1.0472494122981486,0.6722222222222223
+Current values as the only start,ReLU net,1.0779074004992726,0.6722222222222223
+Current values as the only start,ReLU net,1.1094628943275218,0.6722222222222223
+Current values as the only start,ReLU net,1.1419421680558648,0.6777777777777778
+Current values as the only start,ReLU net,1.1753722651306355,0.6777777777777778
+Current values as the only start,ReLU net,1.2097810206889013,0.6777777777777778
+Current values as the only start,ReLU net,1.245197084735032,0.6777777777777778
+Current values as the only start,ReLU net,1.2816499459957584,0.6777777777777778
+Current values as the only start,ReLU net,1.3191699564735717,0.6833333333333333
+Current values as the only start,ReLU net,1.3577883567189277,0.7
+Current values as the only start,ReLU net,1.3975373018422912,0.7
+Current values as the only start,ReLU net,1.438449888287663,0.7055555555555556
+Current values as the only start,ReLU net,1.48056018138991,0.7111111111111111
+Current values as the only start,ReLU net,1.523903243738829,0.7166666666666667
+Current values as the only start,ReLU net,1.5685151643735462,0.7222222222222222
+Current values as the only start,ReLU net,1.6144330888316019,0.7222222222222222
+Current values as the only start,ReLU net,1.661695250077689,0.7222222222222222
+Current values as the only start,ReLU net,1.7103410003378396,0.7333333333333333
+Current values as the only start,ReLU net,1.7604108438655526,0.7333333333333333
+Current values as the only start,ReLU net,1.8119464706671222,0.7333333333333333
+Current values as the only start,ReLU net,1.8649907912142962,0.7333333333333333
+Current values as the only start,ReLU net,1.919587972173111,0.7333333333333333
+Current values as the only start,ReLU net,1.9757834731786994,0.7333333333333333
+Current values as the only start,ReLU net,2.0336240846866724,0.7444444444444445
+Current values as the only start,ReLU net,2.0931579669325737,0.7444444444444445
+Current values as the only start,ReLU net,2.154434690031882,0.75
+Current values as the only start,ReLU net,2.2175052752539317,0.75
+Current values as the only start,ReLU net,2.2824222375040977,0.75
+Current values as the only start,ReLU net,2.349239629049658,0.75
+Current values as the only start,ReLU net,2.4180130845257204,0.7611111111111111
+Current values as the only start,ReLU net,2.4887998672586646,0.7611111111111111
+Current values as the only start,ReLU net,2.561658916945727,0.7611111111111111
+Current values as the only start,ReLU net,2.636650898730358,0.7611111111111111
+Current values as the only start,ReLU net,2.713838253714277,0.7611111111111111
+Current values as the only start,ReLU net,2.793285250948253,0.7611111111111111
+Current values as the only start,ReLU net,2.8750580409448774,0.7722222222222223
+Current values as the only start,ReLU net,2.9592247107579546,0.7722222222222223
+Current values as the only start,ReLU net,3.0458553406742843,0.7722222222222223
+Current values as the only start,ReLU net,3.1350220625651124,0.7833333333333333
+Current values as the only start,ReLU net,3.2267991199458086,0.7833333333333333
+Current values as the only start,ReLU net,3.321262929793748,0.7833333333333333
+Current values as the only start,ReLU net,3.418492146175927,0.7833333333333333
+Current values as the only start,ReLU net,3.518567725739263,0.7833333333333333
+Current values as the only start,ReLU net,3.6215729951180746,0.7833333333333333
+Current values as the only start,ReLU net,3.727593720314938,0.7833333333333333
+Current values as the only start,ReLU net,3.836718178112645,0.7833333333333333
+Current values as the only start,ReLU net,3.949037229576698,0.7833333333333333
+Current values as the only start,ReLU net,4.064644395709628,0.7833333333333333
+Current values as the only start,ReLU net,4.183635935320019,0.7833333333333333
+Current values as the only start,ReLU net,4.306110925171169,0.7833333333333333
+Current values as the only start,ReLU net,4.432171342476085,0.7888888888888889
+Current values as the only start,ReLU net,4.561922149807459,0.7888888888888889
+Current values as the only start,ReLU net,4.695471382493426,0.7944444444444444
+Current values as the only start,ReLU net,4.832930238571752,0.8
+Current values as the only start,ReLU net,4.974413171377452,0.8
+Current values as the only start,ReLU net,5.120037984840887,0.8
+Current values as the only start,ReLU net,5.269925931575656,0.8111111111111111
+Current values as the only start,ReLU net,5.424201813838024,0.8111111111111111
+Current values as the only start,ReLU net,5.58299408744192,0.8111111111111111
+Current values as the only start,ReLU net,5.746434968715974,0.8111111111111111
+Current values as the only start,ReLU net,5.9146605445917455,0.8166666666666667
+Current values as the only start,ReLU net,6.087810885914762,0.8166666666666667
+Current values as the only start,ReLU net,6.2660301640726495,0.8222222222222222
+Current values as the only start,ReLU net,6.449466771037621,0.8277777777777777
+Current values as the only start,ReLU net,6.638273442923081,0.8277777777777777
+Current values as the only start,ReLU net,6.832607387157398,0.8277777777777777
+Current values as the only start,ReLU net,7.032630413380644,0.8277777777777777
+Current values as the only start,ReLU net,7.238509068173248,0.8277777777777777
+Current values as the only start,ReLU net,7.45041477372891,0.8333333333333334
+Current values as the only start,ReLU net,7.66852397058701,0.8333333333333334
+Current values as the only start,ReLU net,7.893018264543567,0.8333333333333334
+Current values as the only start,ReLU net,8.124084577862966,0.8388888888888889
+Current values as the only start,ReLU net,8.361915304916318,0.8388888888888889
+Current values as the only start,ReLU net,8.606708472376159,0.8388888888888889
+Current values as the only start,ReLU net,8.858667904100823,0.8388888888888889
+Current values as the only start,ReLU net,9.118003390845681,0.8388888888888889
+Current values as the only start,ReLU net,9.38493086494272,0.8388888888888889
+Current values as the only start,ReLU net,9.659672580093833,0.8388888888888889
+Current values as the only start,ReLU net,9.942457296427408,0.8388888888888889
+Current values as the only start,ReLU net,10.233520470972575,0.8388888888888889
+Current values as the only start,ReLU net,10.53310445370936,0.85
+Current values as the only start,ReLU net,10.84145868935835,0.85
+Current values as the only start,ReLU net,11.15883992507748,0.85
+Current values as the only start,ReLU net,11.485512424239369,0.85
+Current values as the only start,ReLU net,11.821748186466722,0.85
+Current values as the only start,ReLU net,12.16782717410923,0.85
+Current values as the only start,ReLU net,12.52403754535072,0.85
+Current values as the only start,ReLU net,12.890675894140244,0.85
+Current values as the only start,ReLU net,13.268047497147244,0.85
+Current values as the only start,ReLU net,13.656466567946095,0.85
+Current values as the only start,ReLU net,14.056256518642137,0.85
+Current values as the only start,ReLU net,14.46775022915648,0.85
+Current values as the only start,ReLU net,14.891290324394086,0.85
+Current values as the only start,ReLU net,15.32722945952612,0.85
+Current values as the only start,ReLU net,15.775930613623613,0.85
+Current values as the only start,ReLU net,16.23776739188721,0.85
+Current values as the only start,ReLU net,16.713124336724857,0.85
+Current values as the only start,ReLU net,17.20239724793599,0.85
+Current values as the only start,ReLU net,17.70599351226898,0.85
+Current values as the only start,ReLU net,18.224332442626647,0.85
+Current values as the only start,ReLU net,18.75784562720161,0.8555555555555555
+Current values as the only start,ReLU net,19.306977288832496,0.8555555555555555
+Current values as the only start,ReLU net,19.872184654880535,0.8611111111111112
+Current values as the only start,ReLU net,20.453938337933902,0.8666666666666667
+Current values as the only start,ReLU net,21.05272272765707,0.8666666666666667
+Current values as the only start,ReLU net,21.66903639411181,0.8666666666666667
+Current values as the only start,ReLU net,22.30339250288494,0.8666666666666667
+Current values as the only start,ReLU net,22.956319242369098,0.8666666666666667
+Current values as the only start,ReLU net,23.628360263551752,0.8666666666666667
+Current values as the only start,ReLU net,24.32007513267945,0.8666666666666667
+Current values as the only start,ReLU net,25.032039797173255,0.8666666666666667
+Current values as the only start,ReLU net,25.764847065183744,0.8666666666666667
+Current values as the only start,ReLU net,26.51910709918535,0.8666666666666667
+Current values as the only start,ReLU net,27.295447924020074,0.8666666666666667
+Current values as the only start,ReLU net,28.094515949814063,0.8666666666666667
+Current values as the only start,ReLU net,28.916976510202964,0.8722222222222222
+Current values as the only start,ReLU net,29.763514416313193,0.8722222222222222
+Current values as the only start,ReLU net,30.63483452696084,0.8722222222222222
+Current values as the only start,ReLU net,31.531662335543615,0.8722222222222222
+Current values as the only start,ReLU net,32.454744574113256,0.8722222222222222
+Current values as the only start,ReLU net,33.404849835132445,0.8722222222222222
+Current values as the only start,ReLU net,34.38276921143307,0.8722222222222222
+Current values as the only start,ReLU net,35.389316954909845,0.8722222222222222
+Current values as the only start,ReLU net,36.42533115449638,0.8722222222222222
+Current values as the only start,ReLU net,37.491674433988855,0.8722222222222222
+Current values as the only start,ReLU net,38.58923467029899,0.8777777777777778
+Current values as the only start,ReLU net,39.71892573273302,0.8888888888888888
+Current values as the only start,ReLU net,40.8816882439129,0.8888888888888888
+Current values as the only start,ReLU net,42.07849036297398,0.8888888888888888
+Current values as the only start,ReLU net,43.31032859169001,0.8944444444444445
+Current values as the only start,ReLU net,44.578228604197065,0.9
+Current values as the only start,ReLU net,45.8832461010084,0.9
+Current values as the only start,ReLU net,47.226467688029544,0.9055555555555556
+Current values as the only start,ReLU net,48.60901178130631,0.9055555555555556
+Current values as the only start,ReLU net,50.03202953825999,0.9055555555555556
+Current values as the only start,ReLU net,51.49670581618343,0.9055555555555556
+Current values as the only start,ReLU net,53.004260158796725,0.9055555555555556
+Current values as the only start,ReLU net,54.555947811685144,0.9055555555555556
+Current values as the only start,ReLU net,56.15306076746267,0.9055555555555556
+Current values as the only start,ReLU net,57.79692884153313,0.9111111111111111
+Current values as the only start,ReLU net,59.48892077934331,0.9111111111111111
+Current values as the only start,ReLU net,61.23044539605178,0.9111111111111111
+Current values as the only start,ReLU net,63.02295274956024,0.9166666666666666
+Current values as the only start,ReLU net,64.86793534788508,0.9166666666666666
+Current values as the only start,ReLU net,66.76692939187556,0.9166666666666666
+Current values as the only start,ReLU net,68.72151605431122,0.9166666666666666
+Current values as the only start,ReLU net,70.73332279644438,0.9222222222222223
+Current values as the only start,ReLU net,72.80402472308562,0.9222222222222223
+Current values as the only start,ReLU net,74.93534597735756,0.9333333333333333
+Current values as the only start,ReLU net,77.12906117627992,0.9333333333333333
+Current values as the only start,ReLU net,79.38699688838224,0.9333333333333333
+Current values as the only start,ReLU net,81.71103315457187,0.9333333333333333
+Current values as the only start,ReLU net,84.10310505352605,0.9333333333333333
+Current values as the only start,ReLU net,86.56520431290936,0.9333333333333333
+Current values as the only start,ReLU net,89.09938096776098,0.9333333333333333
+Current values as the only start,ReLU net,91.70774506742931,0.9333333333333333
+Current values as the only start,ReLU net,94.39246843247663,0.9333333333333333
+Current values as the only start,ReLU net,97.15578646301847,0.9388888888888889
+Current values as the only start,ReLU net,100.0,0.9388888888888889
+Best of all starts,Logistic regression,0.0,0.51
+Best of all starts,Logistic regression,0.001,0.51
+Best of all starts,Logistic regression,0.0010292747724096089,0.51
+Best of all starts,Logistic regression,0.001059406557118851,0.51
+Best of all starts,Logistic regression,0.0010904204429677527,0.51
+Best of all starts,Logistic regression,0.0011223422532664173,0.51
+Best of all starts,Logistic regression,0.0011551985672964792,0.51
+Best of all starts,Logistic regression,0.0011890167424419898,0.51
+Best of all starts,Logistic regression,0.0012238249369681924,0.51
+Best of all starts,Logistic regression,0.0012596521334671401,0.51
+Best of all starts,Logistic regression,0.001296528162989669,0.51
+Best of all starts,Logistic regression,0.0013344837298838383,0.51
+Best of all starts,Logistic regression,0.0013735504373605135,0.51
+Best of all starts,Logistic regression,0.0014137608138073614,0.51
+Best of all starts,Logistic regression,0.0014551483398731937,0.51
+Best of all starts,Logistic regression,0.0014977474763452016,0.51
+Best of all starts,Logistic regression,0.0015415936928422718,0.51
+Best of all starts,Logistic regression,0.0015867234973483179,0.51
+Best of all starts,Logistic regression,0.0016331744666101683,0.51
+Best of all starts,Logistic regression,0.0016809852774253638,0.51
+Best of all starts,Logistic regression,0.0017301957388458943,0.51
+Best of all starts,Logistic regression,0.0017808468253246812,0.51
+Best of all starts,Logistic regression,0.0018329807108324356,0.51
+Best of all starts,Logistic regression,0.0018866408039732582,0.51
+Best of all starts,Logistic regression,0.001941871784128255,0.51
+Best of all starts,Logistic regression,0.0019987196386572507,0.51
+Best of all starts,Logistic regression,0.0020572317011895574,0.51
+Best of all starts,Logistic regression,0.002117456691035712,0.51
+Best of all starts,Logistic regression,0.002179444753752986,0.51
+Best of all starts,Logistic regression,0.0022432475028984203,0.51
+Best of all starts,Logistic regression,0.0023089180630041927,0.51
+Best of all starts,Logistic regression,0.002376511113811075,0.51
+Best of all starts,Logistic regression,0.002446082935796798,0.51
+Best of all starts,Logistic regression,0.0025176914570372772,0.51
+Best of all starts,Logistic regression,0.00259139630143966,0.51
+Best of all starts,Logistic regression,0.002667258838387405,0.51
+Best of all starts,Logistic regression,0.0027453422338387145,0.51
+Best of all starts,Logistic regression,0.002825711502920827,0.51
+Best of all starts,Logistic regression,0.002908433564064048,0.51
+Best of all starts,Logistic regression,0.0029935772947204905,0.51
+Best of all starts,Logistic regression,0.003081213588714002,0.51
+Best of all starts,Logistic regression,0.003171415415268999,0.51
+Best of all starts,Logistic regression,0.0032642578797673237,0.51
+Best of all starts,Logistic regression,0.003359818286283781,0.51
+Best of all starts,Logistic regression,0.003458176201952381,0.51
+Best of all starts,Logistic regression,0.003559413523216862,0.51
+Best of all starts,Logistic regression,0.003663614544020716,0.51
+Best of all starts,Logistic regression,0.0037708660259934555,0.51
+Best of all starts,Logistic regression,0.00388125727069154,0.51
+Best of all starts,Logistic regression,0.0039948801939541706,0.51
+Best of all starts,Logistic regression,0.004111829402435829,0.51
+Best of all starts,Logistic regression,0.004232202272379275,0.51
+Best of all starts,Logistic regression,0.004356099030694608,0.51
+Best of all starts,Logistic regression,0.0044836228384119055,0.51
+Best of all starts,Logistic regression,0.004614879876576939,0.51
+Best of all starts,Logistic regression,0.004749979434661412,0.51
+Best of all starts,Logistic regression,0.004889034001561442,0.515
+Best of all starts,Logistic regression,0.005032159359259993,0.515
+Best of all starts,Logistic regression,0.005179474679231213,0.515
+Best of all starts,Logistic regression,0.005331102621667033,0.515
+Best of all starts,Logistic regression,0.005487169437608604,0.515
+Best of all starts,Logistic regression,0.005647805074067557,0.515
+Best of all starts,Logistic regression,0.005813143282224713,0.515
+Best of all starts,Logistic regression,0.005983321728796289,0.515
+Best of all starts,Logistic regression,0.006158482110660267,0.515
+Best of all starts,Logistic regression,0.0063387702728384876,0.515
+Best of all starts,Logistic regression,0.0065243363299326215,0.515
+Best of all starts,Logistic regression,0.006715334791115142,0.515
+Best of all starts,Logistic regression,0.006911924688779366,0.515
+Best of all starts,Logistic regression,0.007114269710955731,0.515
+Best of all starts,Logistic regression,0.007322538337604534,0.515
+Best of all starts,Logistic regression,0.007536903980898541,0.515
+Best of all starts,Logistic regression,0.007757545129612414,0.515
+Best of all starts,Logistic regression,0.007984645497739086,0.515
+Best of all starts,Logistic regression,0.008218394177456807,0.515
+Best of all starts,Logistic regression,0.0084589857965743,0.515
+Best of all starts,Logistic regression,0.008706620680585126,0.515
+Best of all starts,Logistic regression,0.00896150501946605,0.52
+Best of all starts,Logistic regression,0.009223851039358476,0.52
+Best of all starts,Logistic regression,0.00949387717927583,0.52
+Best of all starts,Logistic regression,0.00977180827298391,0.525
+Best of all starts,Logistic regression,0.010057875736205835,0.525
+Best of all starts,Logistic regression,0.010352317759307382,0.525
+Best of all starts,Logistic regression,0.010655379505623053,0.525
+Best of all starts,Logistic regression,0.010967313315588178,0.525
+Best of all starts,Logistic regression,0.011288378916846888,0.525
+Best of all starts,Logistic regression,0.011618843640511002,0.525
+Best of all starts,Logistic regression,0.011958982643749793,0.525
+Best of all starts,Logistic regression,0.012309079138896024,0.525
+Best of all starts,Logistic regression,0.012669424629259064,0.525
+Best of all starts,Logistic regression,0.013040319151841308,0.525
+Best of all starts,Logistic regression,0.01342207152716012,0.525
+Best of all starts,Logistic regression,0.013814999616383224,0.525
+Best of all starts,Logistic regression,0.014219430585991668,0.525
+Best of all starts,Logistic regression,0.014635701180190797,0.525
+Best of all starts,Logistic regression,0.015064158001295926,0.525
+Best of all starts,Logistic regression,0.015505157798326246,0.525
+Best of all starts,Logistic regression,0.01595906776404731,0.525
+Best of all starts,Logistic regression,0.01642626584070931,0.525
+Best of all starts,Logistic regression,0.0169071410347358,0.525
+Best of all starts,Logistic regression,0.01740209374062485,0.525
+Best of all starts,Logistic regression,0.01791153607433231,0.525
+Best of all starts,Logistic regression,0.018435892216414878,0.525
+Best of all starts,Logistic regression,0.018975598765218503,0.525
+Best of all starts,Logistic regression,0.01953110510040632,0.525
+Best of all starts,Logistic regression,0.020102873757128856,0.525
+Best of all starts,Logistic regression,0.02069138081114789,0.525
+Best of all starts,Logistic regression,0.02129711627523478,0.525
+Best of all starts,Logistic regression,0.021920584507173258,0.525
+Best of all starts,Logistic regression,0.02256230462970634,0.525
+Best of all starts,Logistic regression,0.023222810962777247,0.525
+Best of all starts,Logistic regression,0.023902653468423917,0.53
+Best of all starts,Logistic regression,0.024602398208697765,0.53
+Best of all starts,Logistic regression,0.025322627816987946,0.53
+Best of all starts,Logistic regression,0.026063941983143483,0.53
+Best of all starts,Logistic regression,0.026826957952797246,0.53
+Best of all starts,Logistic regression,0.02761231104130753,0.53
+Best of all starts,Logistic regression,0.028420655162745122,0.53
+Best of all starts,Logistic regression,0.029252663374366446,0.53
+Best of all starts,Logistic regression,0.030109028437025925,0.53
+Best of all starts,Logistic regression,0.030990463391994284,0.53
+Best of all starts,Logistic regression,0.03189770215466321,0.53
+Best of all starts,Logistic regression,0.03283150012563046,0.53
+Best of all starts,Logistic regression,0.03379263481967431,0.53
+Best of all starts,Logistic regression,0.0347819065131413,0.53
+Best of all starts,Logistic regression,0.035800138910285786,0.53
+Best of all starts,Logistic regression,0.03684817982911676,0.53
+Best of all starts,Logistic regression,0.0379269019073225,0.53
+Best of all starts,Logistic regression,0.0390372033288609,0.53
+Best of all starts,Logistic regression,0.04018000857182091,0.53
+Best of all starts,Logistic regression,0.04135626917817708,0.535
+Best of all starts,Logistic regression,0.042566964546078716,0.535
+Best of all starts,Logistic regression,0.04381310274533306,0.535
+Best of all starts,Logistic regression,0.045095721356761466,0.535
+Best of all starts,Logistic regression,0.046415888336127774,0.54
+Best of all starts,Logistic regression,0.04777470290335773,0.545
+Best of all starts,Logistic regression,0.049173296457790186,0.545
+Best of all starts,Logistic regression,0.05061283352022219,0.545
+Best of all starts,Logistic regression,0.05209451270253209,0.545
+Best of all starts,Logistic regression,0.05361956770568817,0.545
+Best of all starts,Logistic regression,0.0551892683469738,0.545
+Best of all starts,Logistic regression,0.05680492161728426,0.545
+Best of all starts,Logistic regression,0.05846787276937589,0.545
+Best of all starts,Logistic regression,0.06017950643797334,0.545
+Best of all starts,Logistic regression,0.06194124779266757,0.545
+Best of all starts,Logistic regression,0.06375456372456506,0.545
+Best of all starts,Logistic regression,0.06562096406767558,0.545
+Best of all starts,Logistic regression,0.06754200285605587,0.545
+Best of all starts,Logistic regression,0.06951927961775606,0.545
+Best of all starts,Logistic regression,0.07155444070664578,0.545
+Best of all starts,Logistic regression,0.07364918067322965,0.545
+Best of all starts,Logistic regression,0.07580524367559262,0.545
+Best of all starts,Logistic regression,0.07802442493165049,0.545
+Best of all starts,Logistic regression,0.08030857221391513,0.545
+Best of all starts,Logistic regression,0.08265958738801808,0.545
+Best of all starts,Logistic regression,0.08507942799627444,0.545
+Best of all starts,Logistic regression,0.08757010888760508,0.55
+Best of all starts,Logistic regression,0.09013370389517433,0.55
+Best of all starts,Logistic regression,0.0927723475631406,0.55
+Best of all starts,Logistic regression,0.09548823692395667,0.55
+Best of all starts,Logistic regression,0.09828363332770025,0.55
+Best of all starts,Logistic regression,0.10116086432495808,0.55
+Best of all starts,Logistic regression,0.10412232560483055,0.55
+Best of all starts,Logistic regression,0.10717048298967104,0.55
+Best of all starts,Logistic regression,0.1103078744882215,0.555
+Best of all starts,Logistic regression,0.11353711240885178,0.555
+Best of all starts,Logistic regression,0.11686088553466509,0.555
+Best of all starts,Logistic regression,0.12028196136227776,0.555
+Best of all starts,Logistic regression,0.12380318840613969,0.56
+Best of all starts,Logistic regression,0.12742749857031335,0.56
+Best of all starts,Logistic regression,0.131157909589685,0.56
+Best of all starts,Logistic regression,0.13499752754264296,0.56
+Best of all starts,Logistic regression,0.13894954943731375,0.565
+Best of all starts,Logistic regression,0.1430172658735088,0.565
+Best of all starts,Logistic regression,0.14720406378260015,0.565
+Best of all starts,Logistic regression,0.1515134292476053,0.565
+Best of all starts,Logistic regression,0.15594895040582815,0.565
+Best of all starts,Logistic regression,0.16051432043647615,0.57
+Best of all starts,Logistic regression,0.165213340635737,0.575
+Best of all starts,Logistic regression,0.17004992358187923,0.58
+Best of all starts,Logistic regression,0.17502809639301012,0.585
+Best of all starts,Logistic regression,0.18015200408020238,0.585
+Best of all starts,Logistic regression,0.18542591299878522,0.585
+Best of all starts,Logistic regression,0.1908542144006686,0.585
+Best of all starts,Logistic regression,0.19644142809066267,0.59
+Best of all starts,Logistic regression,0.20219220618983536,0.6
+Best of all starts,Logistic regression,0.2081113370090395,0.605
+Best of all starts,Logistic regression,0.2142037490358383,0.605
+Best of all starts,Logistic regression,0.22047451503814744,0.605
+Best of all starts,Logistic regression,0.2269288562880081,0.605
+Best of all starts,Logistic regression,0.23357214690901212,0.605
+Best of all starts,Logistic regression,0.24040991835099718,0.605
+Best of all starts,Logistic regression,0.247447863995735,0.61
+Best of all starts,Logistic regression,0.25469184389745403,0.61
+Best of all starts,Logistic regression,0.2621478896621356,0.61
+Best of all starts,Logistic regression,0.2698222094696536,0.615
+Best of all starts,Logistic regression,0.2777211932429355,0.615
+Best of all starts,Logistic regression,0.28585141796844715,0.615
+Best of all starts,Logistic regression,0.2942196531724374,0.615
+Best of all starts,Logistic regression,0.3028328665574946,0.615
+Best of all starts,Logistic regression,0.3116982298041143,0.615
+Best of all starts,Logistic regression,0.32082312454210776,0.625
+Best of all starts,Logistic regression,0.33021514849681755,0.625
+Best of all starts,Logistic regression,0.3398821218152667,0.625
+Best of all starts,Logistic regression,0.3498320935775036,0.63
+Best of all starts,Logistic regression,0.360073348498562,0.64
+Best of all starts,Logistic regression,0.3706144138266228,0.65
+Best of all starts,Logistic regression,0.38146406644311776,0.65
+Best of all starts,Logistic regression,0.3926313401706836,0.65
+Best of all starts,Logistic regression,0.40412553329506,0.655
+Best of all starts,Logistic regression,0.4159562163071847,0.655
+Best of all starts,Logistic regression,0.42813323987193913,0.655
+Best of all starts,Logistic regression,0.4406667430301786,0.655
+Best of all starts,Logistic regression,0.45356716164087024,0.655
+Best of all starts,Logistic regression,0.46684523707037895,0.655
+Best of all starts,Logistic regression,0.48051202513612423,0.655
+Best of all starts,Logistic regression,0.494578905312064,0.67
+Best of all starts,Logistic regression,0.5090575902036681,0.67
+Best of all starts,Logistic regression,0.5239601353002644,0.67
+Best of all starts,Logistic regression,0.539298949012887,0.675
+Best of all starts,Logistic regression,0.5550868030059806,0.675
+Best of all starts,Logistic regression,0.571336842831558,0.68
+Best of all starts,Logistic regression,0.5880625988746757,0.69
+Best of all starts,Logistic regression,0.6052779976193349,0.69
+Best of all starts,Logistic regression,0.622997373244184,0.695
+Best of all starts,Logistic regression,0.6412354795576917,0.7
+Best of all starts,Logistic regression,0.6600075022827095,0.71
+Best of all starts,Logistic regression,0.6793290717006696,0.715
+Best of all starts,Logistic regression,0.6992162756659375,0.715
+Best of all starts,Logistic regression,0.7196856730011514,0.715
+Best of all starts,Logistic regression,0.7407543072847163,0.715
+Best of all starts,Logistic regression,0.7624397210419138,0.715
+Best of all starts,Logistic regression,0.7847599703514607,0.72
+Best of all starts,Logistic regression,0.8077336398796711,0.725
+Best of all starts,Logistic regression,0.8313798583547334,0.725
+Best of all starts,Logistic regression,0.8557183144940002,0.725
+Best of all starts,Logistic regression,0.8807692733975462,0.73
+Best of all starts,Logistic regression,0.9065535934216359,0.735
+Best of all starts,Logistic regression,0.9330927435461663,0.735
+Best of all starts,Logistic regression,0.9604088212505378,0.74
+Best of all starts,Logistic regression,0.9885245709128271,0.745
+Best of all starts,Logistic regression,1.0174634027476064,0.745
+Best of all starts,Logistic regression,1.0472494122981486,0.745
+Best of all starts,Logistic regression,1.0779074004992726,0.755
+Best of all starts,Logistic regression,1.1094628943275218,0.755
+Best of all starts,Logistic regression,1.1419421680558648,0.755
+Best of all starts,Logistic regression,1.1753722651306355,0.755
+Best of all starts,Logistic regression,1.2097810206889013,0.755
+Best of all starts,Logistic regression,1.245197084735032,0.755
+Best of all starts,Logistic regression,1.2816499459957584,0.76
+Best of all starts,Logistic regression,1.3191699564735717,0.76
+Best of all starts,Logistic regression,1.3577883567189277,0.76
+Best of all starts,Logistic regression,1.3975373018422912,0.775
+Best of all starts,Logistic regression,1.438449888287663,0.78
+Best of all starts,Logistic regression,1.48056018138991,0.78
+Best of all starts,Logistic regression,1.523903243738829,0.78
+Best of all starts,Logistic regression,1.5685151643735462,0.78
+Best of all starts,Logistic regression,1.6144330888316019,0.78
+Best of all starts,Logistic regression,1.661695250077689,0.785
+Best of all starts,Logistic regression,1.7103410003378396,0.805
+Best of all starts,Logistic regression,1.7604108438655526,0.805
+Best of all starts,Logistic regression,1.8119464706671222,0.805
+Best of all starts,Logistic regression,1.8649907912142962,0.81
+Best of all starts,Logistic regression,1.919587972173111,0.815
+Best of all starts,Logistic regression,1.9757834731786994,0.815
+Best of all starts,Logistic regression,2.0336240846866724,0.815
+Best of all starts,Logistic regression,2.0931579669325737,0.815
+Best of all starts,Logistic regression,2.154434690031882,0.815
+Best of all starts,Logistic regression,2.2175052752539317,0.82
+Best of all starts,Logistic regression,2.2824222375040977,0.82
+Best of all starts,Logistic regression,2.349239629049658,0.825
+Best of all starts,Logistic regression,2.4180130845257204,0.825
+Best of all starts,Logistic regression,2.4887998672586646,0.825
+Best of all starts,Logistic regression,2.561658916945727,0.825
+Best of all starts,Logistic regression,2.636650898730358,0.825
+Best of all starts,Logistic regression,2.713838253714277,0.825
+Best of all starts,Logistic regression,2.793285250948253,0.825
+Best of all starts,Logistic regression,2.8750580409448774,0.825
+Best of all starts,Logistic regression,2.9592247107579546,0.825
+Best of all starts,Logistic regression,3.0458553406742843,0.83
+Best of all starts,Logistic regression,3.1350220625651124,0.83
+Best of all starts,Logistic regression,3.2267991199458086,0.83
+Best of all starts,Logistic regression,3.321262929793748,0.83
+Best of all starts,Logistic regression,3.418492146175927,0.83
+Best of all starts,Logistic regression,3.518567725739263,0.83
+Best of all starts,Logistic regression,3.6215729951180746,0.83
+Best of all starts,Logistic regression,3.727593720314938,0.83
+Best of all starts,Logistic regression,3.836718178112645,0.835
+Best of all starts,Logistic regression,3.949037229576698,0.835
+Best of all starts,Logistic regression,4.064644395709628,0.84
+Best of all starts,Logistic regression,4.183635935320019,0.84
+Best of all starts,Logistic regression,4.306110925171169,0.84
+Best of all starts,Logistic regression,4.432171342476085,0.84
+Best of all starts,Logistic regression,4.561922149807459,0.84
+Best of all starts,Logistic regression,4.695471382493426,0.84
+Best of all starts,Logistic regression,4.832930238571752,0.84
+Best of all starts,Logistic regression,4.974413171377452,0.845
+Best of all starts,Logistic regression,5.120037984840887,0.845
+Best of all starts,Logistic regression,5.269925931575656,0.845
+Best of all starts,Logistic regression,5.424201813838024,0.845
+Best of all starts,Logistic regression,5.58299408744192,0.845
+Best of all starts,Logistic regression,5.746434968715974,0.845
+Best of all starts,Logistic regression,5.9146605445917455,0.845
+Best of all starts,Logistic regression,6.087810885914762,0.85
+Best of all starts,Logistic regression,6.2660301640726495,0.85
+Best of all starts,Logistic regression,6.449466771037621,0.85
+Best of all starts,Logistic regression,6.638273442923081,0.85
+Best of all starts,Logistic regression,6.832607387157398,0.85
+Best of all starts,Logistic regression,7.032630413380644,0.85
+Best of all starts,Logistic regression,7.238509068173248,0.85
+Best of all starts,Logistic regression,7.45041477372891,0.85
+Best of all starts,Logistic regression,7.66852397058701,0.85
+Best of all starts,Logistic regression,7.893018264543567,0.855
+Best of all starts,Logistic regression,8.124084577862966,0.855
+Best of all starts,Logistic regression,8.361915304916318,0.865
+Best of all starts,Logistic regression,8.606708472376159,0.865
+Best of all starts,Logistic regression,8.858667904100823,0.865
+Best of all starts,Logistic regression,9.118003390845681,0.865
+Best of all starts,Logistic regression,9.38493086494272,0.865
+Best of all starts,Logistic regression,9.659672580093833,0.865
+Best of all starts,Logistic regression,9.942457296427408,0.865
+Best of all starts,Logistic regression,10.233520470972575,0.865
+Best of all starts,Logistic regression,10.53310445370936,0.865
+Best of all starts,Logistic regression,10.84145868935835,0.87
+Best of all starts,Logistic regression,11.15883992507748,0.87
+Best of all starts,Logistic regression,11.485512424239369,0.875
+Best of all starts,Logistic regression,11.821748186466722,0.88
+Best of all starts,Logistic regression,12.16782717410923,0.885
+Best of all starts,Logistic regression,12.52403754535072,0.885
+Best of all starts,Logistic regression,12.890675894140244,0.885
+Best of all starts,Logistic regression,13.268047497147244,0.885
+Best of all starts,Logistic regression,13.656466567946095,0.885
+Best of all starts,Logistic regression,14.056256518642137,0.885
+Best of all starts,Logistic regression,14.46775022915648,0.885
+Best of all starts,Logistic regression,14.891290324394086,0.885
+Best of all starts,Logistic regression,15.32722945952612,0.885
+Best of all starts,Logistic regression,15.775930613623613,0.89
+Best of all starts,Logistic regression,16.23776739188721,0.89
+Best of all starts,Logistic regression,16.713124336724857,0.89
+Best of all starts,Logistic regression,17.20239724793599,0.89
+Best of all starts,Logistic regression,17.70599351226898,0.895
+Best of all starts,Logistic regression,18.224332442626647,0.9
+Best of all starts,Logistic regression,18.75784562720161,0.905
+Best of all starts,Logistic regression,19.306977288832496,0.905
+Best of all starts,Logistic regression,19.872184654880535,0.905
+Best of all starts,Logistic regression,20.453938337933902,0.905
+Best of all starts,Logistic regression,21.05272272765707,0.905
+Best of all starts,Logistic regression,21.66903639411181,0.91
+Best of all starts,Logistic regression,22.30339250288494,0.91
+Best of all starts,Logistic regression,22.956319242369098,0.915
+Best of all starts,Logistic regression,23.628360263551752,0.915
+Best of all starts,Logistic regression,24.32007513267945,0.92
+Best of all starts,Logistic regression,25.032039797173255,0.925
+Best of all starts,Logistic regression,25.764847065183744,0.925
+Best of all starts,Logistic regression,26.51910709918535,0.93
+Best of all starts,Logistic regression,27.295447924020074,0.935
+Best of all starts,Logistic regression,28.094515949814063,0.935
+Best of all starts,Logistic regression,28.916976510202964,0.94
+Best of all starts,Logistic regression,29.763514416313193,0.94
+Best of all starts,Logistic regression,30.63483452696084,0.94
+Best of all starts,Logistic regression,31.531662335543615,0.945
+Best of all starts,Logistic regression,32.454744574113256,0.945
+Best of all starts,Logistic regression,33.404849835132445,0.945
+Best of all starts,Logistic regression,34.38276921143307,0.945
+Best of all starts,Logistic regression,35.389316954909845,0.95
+Best of all starts,Logistic regression,36.42533115449638,0.955
+Best of all starts,Logistic regression,37.491674433988855,0.955
+Best of all starts,Logistic regression,38.58923467029899,0.96
+Best of all starts,Logistic regression,39.71892573273302,0.96
+Best of all starts,Logistic regression,40.8816882439129,0.96
+Best of all starts,Logistic regression,42.07849036297398,0.96
+Best of all starts,Logistic regression,43.31032859169001,0.96
+Best of all starts,Logistic regression,44.578228604197065,0.96
+Best of all starts,Logistic regression,45.8832461010084,0.96
+Best of all starts,Logistic regression,47.226467688029544,0.96
+Best of all starts,Logistic regression,48.60901178130631,0.965
+Best of all starts,Logistic regression,50.03202953825999,0.97
+Best of all starts,Logistic regression,51.49670581618343,0.97
+Best of all starts,Logistic regression,53.004260158796725,0.97
+Best of all starts,Logistic regression,54.555947811685144,0.97
+Best of all starts,Logistic regression,56.15306076746267,0.975
+Best of all starts,Logistic regression,57.79692884153313,0.975
+Best of all starts,Logistic regression,59.48892077934331,0.975
+Best of all starts,Logistic regression,61.23044539605178,0.985
+Best of all starts,Logistic regression,63.02295274956024,0.985
+Best of all starts,Logistic regression,64.86793534788508,0.985
+Best of all starts,Logistic regression,66.76692939187556,0.985
+Best of all starts,Logistic regression,68.72151605431122,0.985
+Best of all starts,Logistic regression,70.73332279644438,0.99
+Best of all starts,Logistic regression,72.80402472308562,0.99
+Best of all starts,Logistic regression,74.93534597735756,0.99
+Best of all starts,Logistic regression,77.12906117627992,0.99
+Best of all starts,Logistic regression,79.38699688838224,0.99
+Best of all starts,Logistic regression,81.71103315457187,0.99
+Best of all starts,Logistic regression,84.10310505352605,0.99
+Best of all starts,Logistic regression,86.56520431290936,0.995
+Best of all starts,Logistic regression,89.09938096776098,0.995
+Best of all starts,Logistic regression,91.70774506742931,0.995
+Best of all starts,Logistic regression,94.39246843247663,1.0
+Best of all starts,Logistic regression,97.15578646301847,1.0
+Best of all starts,Logistic regression,100.0,1.0
+Best of all starts,ReLU net,0.0,0.7444444444444445
+Best of all starts,ReLU net,0.001,0.75
+Best of all starts,ReLU net,0.0010292747724096089,0.75
+Best of all starts,ReLU net,0.001059406557118851,0.75
+Best of all starts,ReLU net,0.0010904204429677527,0.75
+Best of all starts,ReLU net,0.0011223422532664173,0.75
+Best of all starts,ReLU net,0.0011551985672964792,0.75
+Best of all starts,ReLU net,0.0011890167424419898,0.75
+Best of all starts,ReLU net,0.0012238249369681924,0.75
+Best of all starts,ReLU net,0.0012596521334671401,0.75
+Best of all starts,ReLU net,0.001296528162989669,0.75
+Best of all starts,ReLU net,0.0013344837298838383,0.75
+Best of all starts,ReLU net,0.0013735504373605135,0.75
+Best of all starts,ReLU net,0.0014137608138073614,0.75
+Best of all starts,ReLU net,0.0014551483398731937,0.75
+Best of all starts,ReLU net,0.0014977474763452016,0.75
+Best of all starts,ReLU net,0.0015415936928422718,0.75
+Best of all starts,ReLU net,0.0015867234973483179,0.75
+Best of all starts,ReLU net,0.0016331744666101683,0.75
+Best of all starts,ReLU net,0.0016809852774253638,0.75
+Best of all starts,ReLU net,0.0017301957388458943,0.75
+Best of all starts,ReLU net,0.0017808468253246812,0.75
+Best of all starts,ReLU net,0.0018329807108324356,0.75
+Best of all starts,ReLU net,0.0018866408039732582,0.75
+Best of all starts,ReLU net,0.001941871784128255,0.75
+Best of all starts,ReLU net,0.0019987196386572507,0.75
+Best of all starts,ReLU net,0.0020572317011895574,0.75
+Best of all starts,ReLU net,0.002117456691035712,0.75
+Best of all starts,ReLU net,0.002179444753752986,0.75
+Best of all starts,ReLU net,0.0022432475028984203,0.75
+Best of all starts,ReLU net,0.0023089180630041927,0.75
+Best of all starts,ReLU net,0.002376511113811075,0.75
+Best of all starts,ReLU net,0.002446082935796798,0.75
+Best of all starts,ReLU net,0.0025176914570372772,0.75
+Best of all starts,ReLU net,0.00259139630143966,0.75
+Best of all starts,ReLU net,0.002667258838387405,0.75
+Best of all starts,ReLU net,0.0027453422338387145,0.75
+Best of all starts,ReLU net,0.002825711502920827,0.75
+Best of all starts,ReLU net,0.002908433564064048,0.75
+Best of all starts,ReLU net,0.0029935772947204905,0.75
+Best of all starts,ReLU net,0.003081213588714002,0.75
+Best of all starts,ReLU net,0.003171415415268999,0.75
+Best of all starts,ReLU net,0.0032642578797673237,0.75
+Best of all starts,ReLU net,0.003359818286283781,0.75
+Best of all starts,ReLU net,0.003458176201952381,0.75
+Best of all starts,ReLU net,0.003559413523216862,0.75
+Best of all starts,ReLU net,0.003663614544020716,0.75
+Best of all starts,ReLU net,0.0037708660259934555,0.75
+Best of all starts,ReLU net,0.00388125727069154,0.75
+Best of all starts,ReLU net,0.0039948801939541706,0.75
+Best of all starts,ReLU net,0.004111829402435829,0.75
+Best of all starts,ReLU net,0.004232202272379275,0.75
+Best of all starts,ReLU net,0.004356099030694608,0.75
+Best of all starts,ReLU net,0.0044836228384119055,0.75
+Best of all starts,ReLU net,0.004614879876576939,0.75
+Best of all starts,ReLU net,0.004749979434661412,0.75
+Best of all starts,ReLU net,0.004889034001561442,0.75
+Best of all starts,ReLU net,0.005032159359259993,0.75
+Best of all starts,ReLU net,0.005179474679231213,0.75
+Best of all starts,ReLU net,0.005331102621667033,0.75
+Best of all starts,ReLU net,0.005487169437608604,0.75
+Best of all starts,ReLU net,0.005647805074067557,0.75
+Best of all starts,ReLU net,0.005813143282224713,0.75
+Best of all starts,ReLU net,0.005983321728796289,0.75
+Best of all starts,ReLU net,0.006158482110660267,0.75
+Best of all starts,ReLU net,0.0063387702728384876,0.75
+Best of all starts,ReLU net,0.0065243363299326215,0.75
+Best of all starts,ReLU net,0.006715334791115142,0.75
+Best of all starts,ReLU net,0.006911924688779366,0.75
+Best of all starts,ReLU net,0.007114269710955731,0.75
+Best of all starts,ReLU net,0.007322538337604534,0.75
+Best of all starts,ReLU net,0.007536903980898541,0.75
+Best of all starts,ReLU net,0.007757545129612414,0.75
+Best of all starts,ReLU net,0.007984645497739086,0.75
+Best of all starts,ReLU net,0.008218394177456807,0.75
+Best of all starts,ReLU net,0.0084589857965743,0.75
+Best of all starts,ReLU net,0.008706620680585126,0.75
+Best of all starts,ReLU net,0.00896150501946605,0.75
+Best of all starts,ReLU net,0.009223851039358476,0.75
+Best of all starts,ReLU net,0.00949387717927583,0.75
+Best of all starts,ReLU net,0.00977180827298391,0.75
+Best of all starts,ReLU net,0.010057875736205835,0.75
+Best of all starts,ReLU net,0.010352317759307382,0.75
+Best of all starts,ReLU net,0.010655379505623053,0.75
+Best of all starts,ReLU net,0.010967313315588178,0.75
+Best of all starts,ReLU net,0.011288378916846888,0.75
+Best of all starts,ReLU net,0.011618843640511002,0.75
+Best of all starts,ReLU net,0.011958982643749793,0.75
+Best of all starts,ReLU net,0.012309079138896024,0.75
+Best of all starts,ReLU net,0.012669424629259064,0.75
+Best of all starts,ReLU net,0.013040319151841308,0.75
+Best of all starts,ReLU net,0.01342207152716012,0.75
+Best of all starts,ReLU net,0.013814999616383224,0.75
+Best of all starts,ReLU net,0.014219430585991668,0.75
+Best of all starts,ReLU net,0.014635701180190797,0.75
+Best of all starts,ReLU net,0.015064158001295926,0.75
+Best of all starts,ReLU net,0.015505157798326246,0.75
+Best of all starts,ReLU net,0.01595906776404731,0.75
+Best of all starts,ReLU net,0.01642626584070931,0.75
+Best of all starts,ReLU net,0.0169071410347358,0.75
+Best of all starts,ReLU net,0.01740209374062485,0.75
+Best of all starts,ReLU net,0.01791153607433231,0.75
+Best of all starts,ReLU net,0.018435892216414878,0.75
+Best of all starts,ReLU net,0.018975598765218503,0.7555555555555555
+Best of all starts,ReLU net,0.01953110510040632,0.7555555555555555
+Best of all starts,ReLU net,0.020102873757128856,0.7555555555555555
+Best of all starts,ReLU net,0.02069138081114789,0.7555555555555555
+Best of all starts,ReLU net,0.02129711627523478,0.7555555555555555
+Best of all starts,ReLU net,0.021920584507173258,0.7555555555555555
+Best of all starts,ReLU net,0.02256230462970634,0.7555555555555555
+Best of all starts,ReLU net,0.023222810962777247,0.7555555555555555
+Best of all starts,ReLU net,0.023902653468423917,0.7555555555555555
+Best of all starts,ReLU net,0.024602398208697765,0.7555555555555555
+Best of all starts,ReLU net,0.025322627816987946,0.7555555555555555
+Best of all starts,ReLU net,0.026063941983143483,0.7555555555555555
+Best of all starts,ReLU net,0.026826957952797246,0.7611111111111111
+Best of all starts,ReLU net,0.02761231104130753,0.7611111111111111
+Best of all starts,ReLU net,0.028420655162745122,0.7611111111111111
+Best of all starts,ReLU net,0.029252663374366446,0.7611111111111111
+Best of all starts,ReLU net,0.030109028437025925,0.7611111111111111
+Best of all starts,ReLU net,0.030990463391994284,0.7611111111111111
+Best of all starts,ReLU net,0.03189770215466321,0.7611111111111111
+Best of all starts,ReLU net,0.03283150012563046,0.7611111111111111
+Best of all starts,ReLU net,0.03379263481967431,0.7611111111111111
+Best of all starts,ReLU net,0.0347819065131413,0.7611111111111111
+Best of all starts,ReLU net,0.035800138910285786,0.7611111111111111
+Best of all starts,ReLU net,0.03684817982911676,0.7611111111111111
+Best of all starts,ReLU net,0.0379269019073225,0.7611111111111111
+Best of all starts,ReLU net,0.0390372033288609,0.7611111111111111
+Best of all starts,ReLU net,0.04018000857182091,0.7611111111111111
+Best of all starts,ReLU net,0.04135626917817708,0.7611111111111111
+Best of all starts,ReLU net,0.042566964546078716,0.7611111111111111
+Best of all starts,ReLU net,0.04381310274533306,0.7611111111111111
+Best of all starts,ReLU net,0.045095721356761466,0.7611111111111111
+Best of all starts,ReLU net,0.046415888336127774,0.7611111111111111
+Best of all starts,ReLU net,0.04777470290335773,0.7611111111111111
+Best of all starts,ReLU net,0.049173296457790186,0.7611111111111111
+Best of all starts,ReLU net,0.05061283352022219,0.7611111111111111
+Best of all starts,ReLU net,0.05209451270253209,0.7666666666666667
+Best of all starts,ReLU net,0.05361956770568817,0.7666666666666667
+Best of all starts,ReLU net,0.0551892683469738,0.7666666666666667
+Best of all starts,ReLU net,0.05680492161728426,0.7666666666666667
+Best of all starts,ReLU net,0.05846787276937589,0.7666666666666667
+Best of all starts,ReLU net,0.06017950643797334,0.7666666666666667
+Best of all starts,ReLU net,0.06194124779266757,0.7722222222222223
+Best of all starts,ReLU net,0.06375456372456506,0.7722222222222223
+Best of all starts,ReLU net,0.06562096406767558,0.7722222222222223
+Best of all starts,ReLU net,0.06754200285605587,0.7777777777777778
+Best of all starts,ReLU net,0.06951927961775606,0.7777777777777778
+Best of all starts,ReLU net,0.07155444070664578,0.7777777777777778
+Best of all starts,ReLU net,0.07364918067322965,0.7777777777777778
+Best of all starts,ReLU net,0.07580524367559262,0.7777777777777778
+Best of all starts,ReLU net,0.07802442493165049,0.7777777777777778
+Best of all starts,ReLU net,0.08030857221391513,0.7833333333333333
+Best of all starts,ReLU net,0.08265958738801808,0.7833333333333333
+Best of all starts,ReLU net,0.08507942799627444,0.7833333333333333
+Best of all starts,ReLU net,0.08757010888760508,0.7833333333333333
+Best of all starts,ReLU net,0.09013370389517433,0.7833333333333333
+Best of all starts,ReLU net,0.0927723475631406,0.7888888888888889
+Best of all starts,ReLU net,0.09548823692395667,0.8
+Best of all starts,ReLU net,0.09828363332770025,0.8
+Best of all starts,ReLU net,0.10116086432495808,0.8
+Best of all starts,ReLU net,0.10412232560483055,0.8
+Best of all starts,ReLU net,0.10717048298967104,0.8
+Best of all starts,ReLU net,0.1103078744882215,0.8
+Best of all starts,ReLU net,0.11353711240885178,0.8
+Best of all starts,ReLU net,0.11686088553466509,0.8055555555555556
+Best of all starts,ReLU net,0.12028196136227776,0.8055555555555556
+Best of all starts,ReLU net,0.12380318840613969,0.8055555555555556
+Best of all starts,ReLU net,0.12742749857031335,0.8111111111111111
+Best of all starts,ReLU net,0.131157909589685,0.8111111111111111
+Best of all starts,ReLU net,0.13499752754264296,0.8111111111111111
+Best of all starts,ReLU net,0.13894954943731375,0.8111111111111111
+Best of all starts,ReLU net,0.1430172658735088,0.8111111111111111
+Best of all starts,ReLU net,0.14720406378260015,0.8166666666666667
+Best of all starts,ReLU net,0.1515134292476053,0.8166666666666667
+Best of all starts,ReLU net,0.15594895040582815,0.8166666666666667
+Best of all starts,ReLU net,0.16051432043647615,0.8166666666666667
+Best of all starts,ReLU net,0.165213340635737,0.8222222222222222
+Best of all starts,ReLU net,0.17004992358187923,0.8222222222222222
+Best of all starts,ReLU net,0.17502809639301012,0.8222222222222222
+Best of all starts,ReLU net,0.18015200408020238,0.8222222222222222
+Best of all starts,ReLU net,0.18542591299878522,0.8277777777777777
+Best of all starts,ReLU net,0.1908542144006686,0.8277777777777777
+Best of all starts,ReLU net,0.19644142809066267,0.8277777777777777
+Best of all starts,ReLU net,0.20219220618983536,0.8277777777777777
+Best of all starts,ReLU net,0.2081113370090395,0.8277777777777777
+Best of all starts,ReLU net,0.2142037490358383,0.8277777777777777
+Best of all starts,ReLU net,0.22047451503814744,0.8277777777777777
+Best of all starts,ReLU net,0.2269288562880081,0.8277777777777777
+Best of all starts,ReLU net,0.23357214690901212,0.8277777777777777
+Best of all starts,ReLU net,0.24040991835099718,0.8277777777777777
+Best of all starts,ReLU net,0.247447863995735,0.8277777777777777
+Best of all starts,ReLU net,0.25469184389745403,0.8277777777777777
+Best of all starts,ReLU net,0.2621478896621356,0.8277777777777777
+Best of all starts,ReLU net,0.2698222094696536,0.8277777777777777
+Best of all starts,ReLU net,0.2777211932429355,0.8277777777777777
+Best of all starts,ReLU net,0.28585141796844715,0.8277777777777777
+Best of all starts,ReLU net,0.2942196531724374,0.8333333333333334
+Best of all starts,ReLU net,0.3028328665574946,0.8333333333333334
+Best of all starts,ReLU net,0.3116982298041143,0.8333333333333334
+Best of all starts,ReLU net,0.32082312454210776,0.8333333333333334
+Best of all starts,ReLU net,0.33021514849681755,0.8388888888888889
+Best of all starts,ReLU net,0.3398821218152667,0.8388888888888889
+Best of all starts,ReLU net,0.3498320935775036,0.8388888888888889
+Best of all starts,ReLU net,0.360073348498562,0.8388888888888889
+Best of all starts,ReLU net,0.3706144138266228,0.8388888888888889
+Best of all starts,ReLU net,0.38146406644311776,0.8444444444444444
+Best of all starts,ReLU net,0.3926313401706836,0.8444444444444444
+Best of all starts,ReLU net,0.40412553329506,0.8444444444444444
+Best of all starts,ReLU net,0.4159562163071847,0.8444444444444444
+Best of all starts,ReLU net,0.42813323987193913,0.8444444444444444
+Best of all starts,ReLU net,0.4406667430301786,0.8444444444444444
+Best of all starts,ReLU net,0.45356716164087024,0.8444444444444444
+Best of all starts,ReLU net,0.46684523707037895,0.8444444444444444
+Best of all starts,ReLU net,0.48051202513612423,0.8444444444444444
+Best of all starts,ReLU net,0.494578905312064,0.85
+Best of all starts,ReLU net,0.5090575902036681,0.8555555555555555
+Best of all starts,ReLU net,0.5239601353002644,0.8555555555555555
+Best of all starts,ReLU net,0.539298949012887,0.8611111111111112
+Best of all starts,ReLU net,0.5550868030059806,0.8666666666666667
+Best of all starts,ReLU net,0.571336842831558,0.8666666666666667
+Best of all starts,ReLU net,0.5880625988746757,0.8777777777777778
+Best of all starts,ReLU net,0.6052779976193349,0.8777777777777778
+Best of all starts,ReLU net,0.622997373244184,0.8777777777777778
+Best of all starts,ReLU net,0.6412354795576917,0.8777777777777778
+Best of all starts,ReLU net,0.6600075022827095,0.8777777777777778
+Best of all starts,ReLU net,0.6793290717006696,0.8777777777777778
+Best of all starts,ReLU net,0.6992162756659375,0.8833333333333333
+Best of all starts,ReLU net,0.7196856730011514,0.8833333333333333
+Best of all starts,ReLU net,0.7407543072847163,0.8833333333333333
+Best of all starts,ReLU net,0.7624397210419138,0.8888888888888888
+Best of all starts,ReLU net,0.7847599703514607,0.8944444444444445
+Best of all starts,ReLU net,0.8077336398796711,0.9
+Best of all starts,ReLU net,0.8313798583547334,0.9
+Best of all starts,ReLU net,0.8557183144940002,0.9055555555555556
+Best of all starts,ReLU net,0.8807692733975462,0.9055555555555556
+Best of all starts,ReLU net,0.9065535934216359,0.9111111111111111
+Best of all starts,ReLU net,0.9330927435461663,0.9111111111111111
+Best of all starts,ReLU net,0.9604088212505378,0.9111111111111111
+Best of all starts,ReLU net,0.9885245709128271,0.9166666666666666
+Best of all starts,ReLU net,1.0174634027476064,0.9166666666666666
+Best of all starts,ReLU net,1.0472494122981486,0.9166666666666666
+Best of all starts,ReLU net,1.0779074004992726,0.9166666666666666
+Best of all starts,ReLU net,1.1094628943275218,0.9166666666666666
+Best of all starts,ReLU net,1.1419421680558648,0.9166666666666666
+Best of all starts,ReLU net,1.1753722651306355,0.9166666666666666
+Best of all starts,ReLU net,1.2097810206889013,0.9166666666666666
+Best of all starts,ReLU net,1.245197084735032,0.9166666666666666
+Best of all starts,ReLU net,1.2816499459957584,0.9166666666666666
+Best of all starts,ReLU net,1.3191699564735717,0.9222222222222223
+Best of all starts,ReLU net,1.3577883567189277,0.9277777777777778
+Best of all starts,ReLU net,1.3975373018422912,0.9277777777777778
+Best of all starts,ReLU net,1.438449888287663,0.9277777777777778
+Best of all starts,ReLU net,1.48056018138991,0.9277777777777778
+Best of all starts,ReLU net,1.523903243738829,0.9277777777777778
+Best of all starts,ReLU net,1.5685151643735462,0.9333333333333333
+Best of all starts,ReLU net,1.6144330888316019,0.9388888888888889
+Best of all starts,ReLU net,1.661695250077689,0.9388888888888889
+Best of all starts,ReLU net,1.7103410003378396,0.9388888888888889
+Best of all starts,ReLU net,1.7604108438655526,0.9388888888888889
+Best of all starts,ReLU net,1.8119464706671222,0.9388888888888889
+Best of all starts,ReLU net,1.8649907912142962,0.9388888888888889
+Best of all starts,ReLU net,1.919587972173111,0.9388888888888889
+Best of all starts,ReLU net,1.9757834731786994,0.9444444444444444
+Best of all starts,ReLU net,2.0336240846866724,0.95
+Best of all starts,ReLU net,2.0931579669325737,0.95
+Best of all starts,ReLU net,2.154434690031882,0.95
+Best of all starts,ReLU net,2.2175052752539317,0.95
+Best of all starts,ReLU net,2.2824222375040977,0.95
+Best of all starts,ReLU net,2.349239629049658,0.9555555555555556
+Best of all starts,ReLU net,2.4180130845257204,0.9555555555555556
+Best of all starts,ReLU net,2.4887998672586646,0.9555555555555556
+Best of all starts,ReLU net,2.561658916945727,0.9555555555555556
+Best of all starts,ReLU net,2.636650898730358,0.9555555555555556
+Best of all starts,ReLU net,2.713838253714277,0.9555555555555556
+Best of all starts,ReLU net,2.793285250948253,0.9555555555555556
+Best of all starts,ReLU net,2.8750580409448774,0.9555555555555556
+Best of all starts,ReLU net,2.9592247107579546,0.9555555555555556
+Best of all starts,ReLU net,3.0458553406742843,0.9555555555555556
+Best of all starts,ReLU net,3.1350220625651124,0.9555555555555556
+Best of all starts,ReLU net,3.2267991199458086,0.9555555555555556
+Best of all starts,ReLU net,3.321262929793748,0.9555555555555556
+Best of all starts,ReLU net,3.418492146175927,0.9611111111111111
+Best of all starts,ReLU net,3.518567725739263,0.9611111111111111
+Best of all starts,ReLU net,3.6215729951180746,0.9611111111111111
+Best of all starts,ReLU net,3.727593720314938,0.9611111111111111
+Best of all starts,ReLU net,3.836718178112645,0.9611111111111111
+Best of all starts,ReLU net,3.949037229576698,0.9611111111111111
+Best of all starts,ReLU net,4.064644395709628,0.9611111111111111
+Best of all starts,ReLU net,4.183635935320019,0.9611111111111111
+Best of all starts,ReLU net,4.306110925171169,0.9611111111111111
+Best of all starts,ReLU net,4.432171342476085,0.9611111111111111
+Best of all starts,ReLU net,4.561922149807459,0.9611111111111111
+Best of all starts,ReLU net,4.695471382493426,0.9611111111111111
+Best of all starts,ReLU net,4.832930238571752,0.9666666666666667
+Best of all starts,ReLU net,4.974413171377452,0.9722222222222222
+Best of all starts,ReLU net,5.120037984840887,0.9722222222222222
+Best of all starts,ReLU net,5.269925931575656,0.9722222222222222
+Best of all starts,ReLU net,5.424201813838024,0.9722222222222222
+Best of all starts,ReLU net,5.58299408744192,0.9722222222222222
+Best of all starts,ReLU net,5.746434968715974,0.9722222222222222
+Best of all starts,ReLU net,5.9146605445917455,0.9722222222222222
+Best of all starts,ReLU net,6.087810885914762,0.9722222222222222
+Best of all starts,ReLU net,6.2660301640726495,0.9722222222222222
+Best of all starts,ReLU net,6.449466771037621,0.9722222222222222
+Best of all starts,ReLU net,6.638273442923081,0.9722222222222222
+Best of all starts,ReLU net,6.832607387157398,0.9722222222222222
+Best of all starts,ReLU net,7.032630413380644,0.9722222222222222
+Best of all starts,ReLU net,7.238509068173248,0.9722222222222222
+Best of all starts,ReLU net,7.45041477372891,0.9722222222222222
+Best of all starts,ReLU net,7.66852397058701,0.9722222222222222
+Best of all starts,ReLU net,7.893018264543567,0.9722222222222222
+Best of all starts,ReLU net,8.124084577862966,0.9722222222222222
+Best of all starts,ReLU net,8.361915304916318,0.9722222222222222
+Best of all starts,ReLU net,8.606708472376159,0.9722222222222222
+Best of all starts,ReLU net,8.858667904100823,0.9722222222222222
+Best of all starts,ReLU net,9.118003390845681,0.9722222222222222
+Best of all starts,ReLU net,9.38493086494272,0.9722222222222222
+Best of all starts,ReLU net,9.659672580093833,0.9722222222222222
+Best of all starts,ReLU net,9.942457296427408,0.9722222222222222
+Best of all starts,ReLU net,10.233520470972575,0.9722222222222222
+Best of all starts,ReLU net,10.53310445370936,0.9777777777777777
+Best of all starts,ReLU net,10.84145868935835,0.9777777777777777
+Best of all starts,ReLU net,11.15883992507748,0.9777777777777777
+Best of all starts,ReLU net,11.485512424239369,0.9777777777777777
+Best of all starts,ReLU net,11.821748186466722,0.9777777777777777
+Best of all starts,ReLU net,12.16782717410923,0.9777777777777777
+Best of all starts,ReLU net,12.52403754535072,0.9833333333333333
+Best of all starts,ReLU net,12.890675894140244,0.9833333333333333
+Best of all starts,ReLU net,13.268047497147244,0.9833333333333333
+Best of all starts,ReLU net,13.656466567946095,0.9833333333333333
+Best of all starts,ReLU net,14.056256518642137,0.9833333333333333
+Best of all starts,ReLU net,14.46775022915648,0.9833333333333333
+Best of all starts,ReLU net,14.891290324394086,0.9833333333333333
+Best of all starts,ReLU net,15.32722945952612,0.9833333333333333
+Best of all starts,ReLU net,15.775930613623613,0.9833333333333333
+Best of all starts,ReLU net,16.23776739188721,0.9833333333333333
+Best of all starts,ReLU net,16.713124336724857,0.9833333333333333
+Best of all starts,ReLU net,17.20239724793599,0.9833333333333333
+Best of all starts,ReLU net,17.70599351226898,0.9833333333333333
+Best of all starts,ReLU net,18.224332442626647,0.9833333333333333
+Best of all starts,ReLU net,18.75784562720161,0.9833333333333333
+Best of all starts,ReLU net,19.306977288832496,0.9833333333333333
+Best of all starts,ReLU net,19.872184654880535,0.9833333333333333
+Best of all starts,ReLU net,20.453938337933902,0.9833333333333333
+Best of all starts,ReLU net,21.05272272765707,0.9888888888888889
+Best of all starts,ReLU net,21.66903639411181,0.9888888888888889
+Best of all starts,ReLU net,22.30339250288494,0.9888888888888889
+Best of all starts,ReLU net,22.956319242369098,0.9888888888888889
+Best of all starts,ReLU net,23.628360263551752,0.9888888888888889
+Best of all starts,ReLU net,24.32007513267945,0.9888888888888889
+Best of all starts,ReLU net,25.032039797173255,0.9888888888888889
+Best of all starts,ReLU net,25.764847065183744,0.9888888888888889
+Best of all starts,ReLU net,26.51910709918535,0.9888888888888889
+Best of all starts,ReLU net,27.295447924020074,0.9888888888888889
+Best of all starts,ReLU net,28.094515949814063,0.9888888888888889
+Best of all starts,ReLU net,28.916976510202964,0.9888888888888889
+Best of all starts,ReLU net,29.763514416313193,0.9888888888888889
+Best of all starts,ReLU net,30.63483452696084,0.9888888888888889
+Best of all starts,ReLU net,31.531662335543615,0.9888888888888889
+Best of all starts,ReLU net,32.454744574113256,0.9888888888888889
+Best of all starts,ReLU net,33.404849835132445,0.9888888888888889
+Best of all starts,ReLU net,34.38276921143307,0.9888888888888889
+Best of all starts,ReLU net,35.389316954909845,0.9888888888888889
+Best of all starts,ReLU net,36.42533115449638,0.9888888888888889
+Best of all starts,ReLU net,37.491674433988855,0.9888888888888889
+Best of all starts,ReLU net,38.58923467029899,0.9888888888888889
+Best of all starts,ReLU net,39.71892573273302,0.9888888888888889
+Best of all starts,ReLU net,40.8816882439129,0.9888888888888889
+Best of all starts,ReLU net,42.07849036297398,0.9888888888888889
+Best of all starts,ReLU net,43.31032859169001,0.9888888888888889
+Best of all starts,ReLU net,44.578228604197065,0.9888888888888889
+Best of all starts,ReLU net,45.8832461010084,0.9888888888888889
+Best of all starts,ReLU net,47.226467688029544,0.9888888888888889
+Best of all starts,ReLU net,48.60901178130631,0.9888888888888889
+Best of all starts,ReLU net,50.03202953825999,0.9888888888888889
+Best of all starts,ReLU net,51.49670581618343,0.9888888888888889
+Best of all starts,ReLU net,53.004260158796725,0.9888888888888889
+Best of all starts,ReLU net,54.555947811685144,0.9888888888888889
+Best of all starts,ReLU net,56.15306076746267,0.9888888888888889
+Best of all starts,ReLU net,57.79692884153313,0.9888888888888889
+Best of all starts,ReLU net,59.48892077934331,0.9888888888888889
+Best of all starts,ReLU net,61.23044539605178,0.9888888888888889
+Best of all starts,ReLU net,63.02295274956024,0.9888888888888889
+Best of all starts,ReLU net,64.86793534788508,0.9888888888888889
+Best of all starts,ReLU net,66.76692939187556,0.9888888888888889
+Best of all starts,ReLU net,68.72151605431122,0.9888888888888889
+Best of all starts,ReLU net,70.73332279644438,0.9888888888888889
+Best of all starts,ReLU net,72.80402472308562,0.9888888888888889
+Best of all starts,ReLU net,74.93534597735756,0.9888888888888889
+Best of all starts,ReLU net,77.12906117627992,0.9888888888888889
+Best of all starts,ReLU net,79.38699688838224,0.9888888888888889
+Best of all starts,ReLU net,81.71103315457187,0.9888888888888889
+Best of all starts,ReLU net,84.10310505352605,0.9888888888888889
+Best of all starts,ReLU net,86.56520431290936,0.9888888888888889
+Best of all starts,ReLU net,89.09938096776098,0.9888888888888889
+Best of all starts,ReLU net,91.70774506742931,0.9888888888888889
+Best of all starts,ReLU net,94.39246843247663,0.9888888888888889
+Best of all starts,ReLU net,97.15578646301847,0.9888888888888889
+Best of all starts,ReLU net,100.0,0.9888888888888889

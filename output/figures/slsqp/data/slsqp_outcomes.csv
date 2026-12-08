@@ -1,0 +1,9 @@
+model,outcome,share,starts
+Logistic regression,Exact optimum,0.291,6000
+Logistic regression,Within 1%,0.25833333333333336,6000
+Logistic regression,More than 1% above optimum,0.4495,6000
+Logistic regression,Not approved after rounding,0.0011666666666666668,6000
+ReLU net,Exact optimum,0.5007407407407407,5400
+ReLU net,Within 1%,0.18888888888888888,5400
+ReLU net,More than 1% above optimum,0.2624074074074074,5400
+ReLU net,Not approved after rounding,0.047962962962962964,5400
