@@ -61,3 +61,23 @@ applicant approved.
 Options: `--n` (applicants to solve; 3846 = all denied by both models), `--models logistic
 relu_net`, `--time-limit` (seconds per applicant, default 120), `--check` (also solve with
 `scipy.optimize.milp` and compare).
+
+## Comparison: multistart SLSQP
+
+| File                         | Contents                                                                                                                                                                                       |
+| ---------------------------- | ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| `optimization/continuous.py` | Continuous version of the problem: PCHIP-smoothed CDF cost, SLSQP from many starts, and rounding back onto the candidate grid                                                                   |
+| `run_slsqp.py`               | Runs SLSQP on a sample of denied applicants and compares each result with the proven optimum from `scipy.optimize.milp`. Writes `output/results/slsqp_<date>_<time>/`: `slsqp_starts_<model>.csv`, `slsqp_applicants_<model>.csv` and `slsqp_summary.json` |
+
+```
+python run_slsqp.py --n 200 --workers 8
+```
+
+Each variable moves continuously from its current value toward its training bound. Start 0 is
+the applicant's current values; the others are random. Each SLSQP result is mapped to the
+cheapest approved grid point among the candidates bracketing it and re-scored with the exact
+cost and the true model, so it can be compared directly with the optimum. Uses the same
+applicants as `run_recourse.py` with the same `--n`.
+
+Options: `--n`, `--models`, `--starts` (default 30), `--time-limit` (seconds per `milp` solve,
+default 120), `--workers` (parallel processes).

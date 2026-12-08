@@ -1,0 +1,62 @@
+{
+  "settings": {
+    "n_applicants": 200,
+    "starts": 30,
+    "seed": 0,
+    "reference": null,
+    "models": [
+      "logistic",
+      "relu_net"
+    ]
+  },
+  "models": {
+    "logistic": {
+      "applicants": 200,
+      "errors": 0,
+      "with_recourse": 200,
+      "no_recourse": 0,
+      "optimum_unknown": 0,
+      "starts_total": 6000,
+      "share_starts_slsqp_success": 0.5955,
+      "share_starts_cont_feasible": 0.9143333333333333,
+      "share_starts_rounded_approved": 0.9988333333333334,
+      "seconds_per_applicant_median": 0.39724127102817874,
+      "nit_median": 15.0,
+      "min_ratio_sanity": 0.9999999999999996,
+      "false_recourse": 0,
+      "share_best_of_starts_optimal": 0.51,
+      "share_best_of_starts_within_1pct": 0.745,
+      "share_current_start_within_1pct": 0.535,
+      "share_current_start_optimal": 0.28,
+      "share_starts_optimal_mean": 0.2909999999999999,
+      "best_ratio_median": 1.0000000000000107,
+      "median_ratio_median": 1.0067747845928352,
+      "current_start_ratio_median": 1.0081523158918486,
+      "n_distinct_solutions_median": 3.0
+    },
+    "relu_net": {
+      "applicants": 200,
+      "errors": 0,
+      "with_recourse": 180,
+      "no_recourse": 20,
+      "optimum_unknown": 0,
+      "starts_total": 6000,
+      "share_starts_slsqp_success": 0.4538333333333333,
+      "share_starts_cont_feasible": 0.6791666666666667,
+      "share_starts_rounded_approved": 0.8568333333333333,
+      "seconds_per_applicant_median": 0.7581518524093553,
+      "nit_median": 19.0,
+      "min_ratio_sanity": 0.9999999999993846,
+      "false_recourse": 0,
+      "share_best_of_starts_optimal": 0.7444444444444445,
+      "share_best_of_starts_within_1pct": 0.9166666666666666,
+      "share_current_start_within_1pct": 0.6666666666666666,
+      "share_current_start_optimal": 0.5,
+      "share_starts_optimal_mean": 0.5007407407407408,
+      "best_ratio_median": 1.0,
+      "median_ratio_median": 1.000004874061484,
+      "current_start_ratio_median": 1.0000000000000115,
+      "n_distinct_solutions_median": 2.0
+    }
+  }
+}
