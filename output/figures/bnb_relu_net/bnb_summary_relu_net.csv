@@ -1,0 +1,26 @@
+metric,value
+applicants,3846.0
+optimal,3480.0
+no recourse (infeasible),337.0
+"time limit, incumbent found",13.0
+"time limit, no incumbent",12.0
+solver error,4.0
+nodes median (optimal),180.5
+nodes p90 (optimal),1773.8999999999992
+nodes max (optimal),12500.0
+seconds median (optimal),4.464259649976157
+seconds p90 (optimal),46.21236044999677
+nodes median (infeasible),76.0
+root bound = 0 share (optimal),0.9594827586206897
+cost median,0.4327187904729156
+cost mean,1.8416777112011817
+cost > 5 share,0.07902298850574713
+single-feature warm start found,0.8945402298850574
+warm start was optimal,0.3488596209444266
+warm start / optimum median,1.0492142897128742
+features changed mean,2.0982758620689657
+changes annual_income,0.457183908045977
+changes savings_assets,0.09281609195402299
+changes current_debt,0.35660919540229885
+changes loan_amount,0.4364942528735632
+changes credit_score,0.7551724137931034
