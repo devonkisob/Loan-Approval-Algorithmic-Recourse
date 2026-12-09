@@ -1,0 +1,196 @@
+{
+  "settings": {
+    "models": [
+      "logistic"
+    ],
+    "n_applicants": 50,
+    "seed": 0,
+    "time_limit": 60.0,
+    "check": true,
+    "reference_setting": "sos/best/warm"
+  },
+  "models": {
+    "logistic": {
+      "by_setting": {
+        "sos/best/warm": {
+          "runs": 50,
+          "status": {
+            "optimal": 50
+          },
+          "same_cost_as_reference": 50,
+          "nodes_median": 11.0,
+          "nodes_mean": 15.5,
+          "nodes_max": 83,
+          "seconds_median": 0.03702275000978261,
+          "seconds_mean": 0.04957008339231834,
+          "seconds_total": 2.478504169615917,
+          "pruned_bound_total": 731,
+          "pruned_infeasible_total": 4,
+          "pruned_integral_total": 90,
+          "gap_max": 0.0,
+          "matches_milp": 50
+        },
+        "sos/best/cold": {
+          "runs": 50,
+          "status": {
+            "optimal": 50
+          },
+          "same_cost_as_reference": 50,
+          "nodes_median": 11.0,
+          "nodes_mean": 15.5,
+          "nodes_max": 83,
+          "seconds_median": 0.032050541951321065,
+          "seconds_mean": 0.045911524263210594,
+          "seconds_total": 2.2955762131605297,
+          "pruned_bound_total": 717,
+          "pruned_infeasible_total": 4,
+          "pruned_integral_total": 104,
+          "gap_max": 0.0,
+          "matches_milp": 50
+        },
+        "sos/depth/warm": {
+          "runs": 50,
+          "status": {
+            "optimal": 50
+          },
+          "same_cost_as_reference": 50,
+          "nodes_median": 15.5,
+          "nodes_mean": 23.36,
+          "nodes_max": 153,
+          "seconds_median": 0.038344291562680155,
+          "seconds_mean": 0.06599303833208978,
+          "seconds_total": 3.299651916604489,
+          "pruned_bound_total": 1006,
+          "pruned_infeasible_total": 81,
+          "pruned_integral_total": 131,
+          "gap_max": 0.0,
+          "matches_milp": 50
+        },
+        "sos/depth/cold": {
+          "runs": 50,
+          "status": {
+            "optimal": 50
+          },
+          "same_cost_as_reference": 50,
+          "nodes_median": 16.0,
+          "nodes_mean": 23.68,
+          "nodes_max": 153,
+          "seconds_median": 0.03946470801020041,
+          "seconds_mean": 0.06451511833816767,
+          "seconds_total": 3.2257559169083834,
+          "pruned_bound_total": 999,
+          "pruned_infeasible_total": 89,
+          "pruned_integral_total": 146,
+          "gap_max": 0.0,
+          "matches_milp": 50
+        },
+        "var/best/warm": {
+          "runs": 50,
+          "status": {
+            "optimal": 50
+          },
+          "same_cost_as_reference": 50,
+          "nodes_median": 37.5,
+          "nodes_mean": 56.62,
+          "nodes_max": 230,
+          "seconds_median": 0.09835170797305182,
+          "seconds_mean": 0.17087141575990245,
+          "seconds_total": 8.543570787995122,
+          "pruned_bound_total": 2766,
+          "pruned_infeasible_total": 7,
+          "pruned_integral_total": 108,
+          "gap_max": 0.0,
+          "matches_milp": 50
+        },
+        "var/best/cold": {
+          "runs": 50,
+          "status": {
+            "optimal": 50
+          },
+          "same_cost_as_reference": 50,
+          "nodes_median": 37.5,
+          "nodes_mean": 56.62,
+          "nodes_max": 230,
+          "seconds_median": 0.09028093749657273,
+          "seconds_mean": 0.14942552495514974,
+          "seconds_total": 7.471276247757487,
+          "pruned_bound_total": 2724,
+          "pruned_infeasible_total": 7,
+          "pruned_integral_total": 150,
+          "gap_max": 0.0,
+          "matches_milp": 50
+        },
+        "var/depth/warm": {
+          "runs": 50,
+          "status": {
+            "optimal": 50
+          },
+          "same_cost_as_reference": 50,
+          "nodes_median": 79.5,
+          "nodes_mean": 113.9,
+          "nodes_max": 395,
+          "seconds_median": 0.18116664548870176,
+          "seconds_mean": 0.298075116686523,
+          "seconds_total": 14.903755834326148,
+          "pruned_bound_total": 5323,
+          "pruned_infeasible_total": 195,
+          "pruned_integral_total": 227,
+          "gap_max": 0.0,
+          "matches_milp": 50
+        },
+        "var/depth/cold": {
+          "runs": 50,
+          "status": {
+            "optimal": 50
+          },
+          "same_cost_as_reference": 50,
+          "nodes_median": 79.5,
+          "nodes_mean": 114.16,
+          "nodes_max": 395,
+          "seconds_median": 0.184794062981382,
+          "seconds_mean": 0.33130140088964255,
+          "seconds_total": 16.565070044482127,
+          "pruned_bound_total": 5290,
+          "pruned_infeasible_total": 195,
+          "pruned_integral_total": 273,
+          "gap_max": 0.0,
+          "matches_milp": 50
+        }
+      },
+      "warm_start_effect": {
+        "sos/best": {
+          "applicants_compared": 50,
+          "nodes_saved_median": 0.0,
+          "nodes_ratio_on_over_off_median": 1.0,
+          "seconds_ratio_on_over_off_median": 1.0914134371909956,
+          "applicants_warm_start_found": 45,
+          "warm_start_already_optimal": 5
+        },
+        "sos/depth": {
+          "applicants_compared": 50,
+          "nodes_saved_median": 0.0,
+          "nodes_ratio_on_over_off_median": 1.0,
+          "seconds_ratio_on_over_off_median": 1.005760800972082,
+          "applicants_warm_start_found": 45,
+          "warm_start_already_optimal": 5
+        },
+        "var/best": {
+          "applicants_compared": 50,
+          "nodes_saved_median": 0.0,
+          "nodes_ratio_on_over_off_median": 1.0,
+          "seconds_ratio_on_over_off_median": 1.0037650331005556,
+          "applicants_warm_start_found": 45,
+          "warm_start_already_optimal": 5
+        },
+        "var/depth": {
+          "applicants_compared": 50,
+          "nodes_saved_median": 0.0,
+          "nodes_ratio_on_over_off_median": 1.0,
+          "seconds_ratio_on_over_off_median": 0.9976321954871834,
+          "applicants_warm_start_found": 45,
+          "warm_start_already_optimal": 5
+        }
+      }
+    }
+  }
+}
